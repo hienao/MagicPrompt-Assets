@@ -1,0 +1,5816 @@
+[
+  {
+    "id": "mp1",
+    "category": "海报",
+    "title": "夏日柑橘海报",
+    "ratio": 0.7843137254901961,
+    "ref": false,
+    "prompt": "设计一张海报作品，主题是{{主题|黄柠檬与两片墨绿叶}}。复古丝印海报。顶部衬线粗体写“{{主标题|Squeeze}}”，底部小字“{{副标题|一口入夏}}”。果实向右上倾斜，左上留一弧高光，墨绿扁平投影。底色为{{底色|#f34b2c}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "替换水果、标题和底色，制作一张夏季饮品海报。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "海报",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm102578",
+    "category": "人像",
+    "title": "金墙与蓝裙",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|青蓝缎裙斜铺在椅背下，背后金黄碎花墙布与青花瓶交相呼应}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1921.1239",
+    "credit": "参考原作《Portrait of Dora Wheeler》 · William Merritt Chase · Cleveland Museum of Art · CC0",
+    "ratio": 1.052,
+    "author": "MagicPrompt",
+    "imageAuthor": "William Merritt Chase",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp2",
+    "category": "插画",
+    "title": "山谷旅行画报",
+    "ratio": 0.8695652173913043,
+    "ref": false,
+    "prompt": "设计一张插画作品，主题是{{主题|山谷与蜿蜒小路}}。蓝灰多边形远山层叠，奶白太阳偏右。前景为墨绿山坡和橙黄草甸，白色小路从远处弯向右下。左上写 The Valley。底色为{{底色|#bbd9f0}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "插画",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm141639",
+    "category": "壁纸",
+    "title": "荒野燃霞",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|天边一道柿红落霞划开厚重云层，暗林的倒影沉入湖面}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1965.233",
+    "credit": "参考原作《Twilight in the Wilderness》 · Frederic Edwin Church · Cleveland Museum of Art · CC0",
+    "ratio": 1.601,
+    "author": "MagicPrompt",
+    "imageAuthor": "Frederic Edwin Church",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp3",
+    "category": "壁纸",
+    "title": "珊瑚色星环",
+    "ratio": 0.7142857142857143,
+    "ref": false,
+    "prompt": "设计一张壁纸作品，主题是{{主题|紫色行星与珊瑚红色轨道}}。正中画深紫球体，左上嵌杏色圆形，扁椭圆轨道右端抬高，右上点缀四角星。底色为{{底色|#cbbbe9}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "壁纸",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149112",
+    "category": "空间",
+    "title": "高架站台",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|俯视视角把楼梯、站台和粉橘墙体切割成斜向色块，远端放一个极小行人}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1977.43",
+    "credit": "参考原作《Church Street El》 · Charles Sheeler · Cleveland Museum of Art · CC0",
+    "ratio": 1.198,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Sheeler",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp4",
+    "category": "电商",
+    "title": "琥珀精油瓶",
+    "ratio": 0.9049773755656109,
+    "ref": false,
+    "prompt": "设计一张电商作品，主题是{{主题|OLIVA 琥珀色玻璃瓶}}。斜阳投下两个三角形阴影，矮胖瓶身配哑黑盖，米白腰封上居中印橄榄绿衬线字，扁平矢量广告。底色为{{底色|#ecdcc4}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "电商",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm135299",
+    "category": "人像",
+    "title": "蓝绿侧影",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|金发女子望向右方，青绿衣领与深蓝花丛由短促笔触串联}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1958.31",
+    "credit": "参考原作《Adeline Ravoux》 · Vincent van Gogh · Cleveland Museum of Art · CC0",
+    "ratio": 1.003,
+    "author": "MagicPrompt",
+    "imageAuthor": "Vincent van Gogh",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm93014",
+    "category": "壁纸",
+    "title": "暴雨后的山脊",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|斜阳从左上穿过山谷，深褐树林与山间一线亮水形成明暗界线}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1917.1335",
+    "credit": "参考原作《View of Schroon Mountain, Essex County, New York, After a Storm》 · Thomas Cole · Cleveland Museum of Art · CC0",
+    "ratio": 1.629,
+    "author": "MagicPrompt",
+    "imageAuthor": "Thomas Cole",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm135382",
+    "category": "人像",
+    "title": "窗外红巾",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|雪日双扇窗外停着一位红围巾行人，隔着薄纱帘描绘她回望的瞬间}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1958.39",
+    "credit": "参考原作《The Red Kerchief》 · Claude Monet · Cleveland Museum of Art · CC0",
+    "ratio": 0.803,
+    "author": "MagicPrompt",
+    "imageAuthor": "Claude Monet",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm140161",
+    "category": "空间",
+    "title": "天井晾衣绳",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|白床单在赭石色楼群间斜跨天井，阳光落在薄布的褶皱}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1964.160",
+    "credit": "参考原作《A Woman's Work》 · John Sloan · Cleveland Museum of Art · CC0",
+    "ratio": 0.811,
+    "author": "MagicPrompt",
+    "imageAuthor": "John Sloan",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm127571",
+    "category": "人像",
+    "title": "指向天边",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|戴软帽的男子在石栏旁向右上方伸出手臂，远处的蓝天压低饱和度}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1950.250",
+    "credit": "参考原作《Portrait of a Man, Possibly Girolamo Rosati》 · Lorenzo Lotto · Cleveland Museum of Art · CC0",
+    "ratio": 0.923,
+    "author": "MagicPrompt",
+    "imageAuthor": "Lorenzo Lotto",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160885",
+    "category": "人像",
+    "title": "蕾丝与黑衣",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|男士一手叉腰，宽大的白色蕾丝领从近黑的外套中浮现}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1999.173",
+    "credit": "参考原作《Portrait of Tieleman Roosterman》 · Frans Hals · Cleveland Museum of Art · CC0",
+    "ratio": 0.744,
+    "author": "MagicPrompt",
+    "imageAuthor": "Frans Hals",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm140408",
+    "category": "插画",
+    "title": "荒原双翼",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|两只褐羽大鸟在岩石上展开长翅，翅尖形成交叉的斜线}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1964.351",
+    "credit": "参考原作《Peregrine Falcons (Duck Hawks)》 · John James Audubon · Cleveland Museum of Art · CC0",
+    "ratio": 1.416,
+    "author": "MagicPrompt",
+    "imageAuthor": "John James Audubon",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm135428",
+    "category": "插画",
+    "title": "林中狩猎",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|森林围出一块受光的草坪，微小猎人沿弧形小径散开}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1958.425",
+    "credit": "参考原作《Hunting near Hartenfels Castle》 · Lucas Cranach the Elder · Cleveland Museum of Art · CC0",
+    "ratio": 1.458,
+    "author": "MagicPrompt",
+    "imageAuthor": "Lucas Cranach the Elder",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp5",
+    "category": "海报",
+    "title": "午夜爵士",
+    "ratio": 0.7272727272727273,
+    "ref": false,
+    "prompt": "设计一张海报作品，主题是{{主题|午夜爵士现场}}。上沿粗体 JAZZ，下沿写 MIDNIGHT / LIVE，红黄相间的长圆条按十度旋转围出黑色唱片孔。底色为{{底色|#17293c}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "海报",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm138359",
+    "category": "插画",
+    "title": "暗桌上的果盘",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|高脚杯立在黑背景里，桌沿的果实和银盘各留一点锐利反光}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1962.292",
+    "credit": "参考原作《Wineglass and a Bowl of Fruit》 · Willem Kalf · Cleveland Museum of Art · CC0",
+    "ratio": 0.837,
+    "author": "MagicPrompt",
+    "imageAuthor": "Willem Kalf",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm137259",
+    "category": "人像",
+    "title": "黄昏花束",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|黑衣女子捧一小束鲜花，卷发与落日的铜色余光相接}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1962.2",
+    "credit": "参考原作《Mme L . . . (Laure Borreau)》 · Gustave Courbet · Cleveland Museum of Art · CC0",
+    "ratio": 0.766,
+    "author": "MagicPrompt",
+    "imageAuthor": "Gustave Courbet",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm98268",
+    "category": "人像",
+    "title": "军装肖像",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|蓝色长外衣与米色马甲形成竖向色带，腰间斜挎带打破对称}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1917.946",
+    "credit": "参考原作《George Washington at Princeton》 · Charles Willson Peale、Workshop · Cleveland Museum of Art · CC0",
+    "ratio": 0.922,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Willson Peale、Workshop",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm122351",
+    "category": "壁纸",
+    "title": "火光溶于雾",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|金橙火光从大片灰蓝水雾中散开，地平线若隐若现}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1942.647",
+    "credit": "参考原作《The Burning of the Houses of Lords and Commons, 16 October 1834》 · Joseph Mallord William Turner · Cleveland Museum of Art · CC0",
+    "ratio": 1.347,
+    "author": "MagicPrompt",
+    "imageAuthor": "Joseph Mallord William Turner",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm126769",
+    "category": "插画",
+    "title": "绿林深处",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|在棕榈长叶和茂密树冠之间藏入猛虎与猎物的身影，前景叶片清晰可数}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1949.186",
+    "credit": "参考原作《Fight Between a Tiger and a Buffalo》 · Henri Rousseau · Cleveland Museum of Art · CC0",
+    "ratio": 1.117,
+    "author": "MagicPrompt",
+    "imageAuthor": "Henri Rousseau",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm135214",
+    "category": "插画",
+    "title": "庭院乐师",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|白色雕塑般的乐手斜抱弦乐器，后方石栏与浓密树冠逐层虚化}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1958.23",
+    "credit": "参考原作《The Troubadour》 · Honoré Daumier · Cleveland Museum of Art · CC0",
+    "ratio": 0.666,
+    "author": "MagicPrompt",
+    "imageAuthor": "Honoré Daumier",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm97155",
+    "category": "人像",
+    "title": "黑绒双人像",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|两位黑衣人物相对而立，袖口、领口和手势在暗色中组成节奏}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1916.793",
+    "credit": "参考原作《Portrait of a Couple》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.408,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm134072",
+    "category": "壁纸",
+    "title": "秋林薄暮",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|红褐树冠排列在远处草场，昏黄天空透过稀疏枝干}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1956.578",
+    "credit": "参考原作《Sunny Autumn Day》 · George Inness · Cleveland Museum of Art · CC0",
+    "ratio": 1.321,
+    "author": "MagicPrompt",
+    "imageAuthor": "George Inness",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp6",
+    "category": "海报",
+    "title": "蓝调泳池",
+    "ratio": 0.8,
+    "ref": false,
+    "prompt": "设计一张海报作品，主题是{{主题|POOL 夏日泳池}}。九行白色等距波纹托起一颗橘红色橡胶球，英文标题放在左上。底色为{{底色|#2458c5}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "海报",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm125249",
+    "category": "插画",
+    "title": "斑驳树径",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|蓝灰树干沿小路扭转伸展，以碎金短线表现地面跳跃的光斑}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1947.209",
+    "credit": "参考原作《The Large Plane Trees (Road Menders at Saint-Rémy)》 · Vincent van Gogh · Cleveland Museum of Art · CC0",
+    "ratio": 1.253,
+    "author": "MagicPrompt",
+    "imageAuthor": "Vincent van Gogh",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm147017",
+    "category": "壁纸",
+    "title": "风起荒丘",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|厚重灰云挤向山路，赭褐荒地留几处强烈亮面}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1972.48",
+    "credit": "参考原作《Branch Hill Pond, Hampstead》 · John Constable · Cleveland Museum of Art · CC0",
+    "ratio": 1.294,
+    "author": "MagicPrompt",
+    "imageAuthor": "John Constable",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149665",
+    "category": "空间",
+    "title": "峭壁残垣",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|低视角仰看孤立的红褐拱墙，明亮云缝和深黑树影分列两侧}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1979.57",
+    "credit": "参考原作《Ruin by the Sea》 · Arnold Böcklin · Cleveland Museum of Art · CC0",
+    "ratio": 0.735,
+    "author": "MagicPrompt",
+    "imageAuthor": "Arnold Böcklin",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm171296",
+    "category": "壁纸",
+    "title": "松林远湖",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|暗色近树框住银色水面和蓝紫山峰，微暖天光落在远岸}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/2014.12",
+    "credit": "参考原作《Vale of Kashmir》 · Robert S. Duncanson · Cleveland Museum of Art · CC0",
+    "ratio": 1.829,
+    "author": "MagicPrompt",
+    "imageAuthor": "Robert S. Duncanson",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm147938",
+    "category": "空间",
+    "title": "穹顶下的光",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|圆形穹顶顶端透出天光，层层下凹的方格向圆心收拢，人物缩成微点}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1974.39",
+    "credit": "参考原作《Interior of the Pantheon, Rome》 · Giovanni Paolo Panini · Cleveland Museum of Art · CC0",
+    "ratio": 0.77,
+    "author": "MagicPrompt",
+    "imageAuthor": "Giovanni Paolo Panini",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm128392",
+    "category": "壁纸",
+    "title": "绿荫密语",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|细碎黄绿叶片覆盖整幅林地，树干倾斜交织，中间藏一条窄路}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1951.356",
+    "credit": "参考原作《Edge of the Woods Near L'Hermitage, Pontoise》 · Camille Pissarro · Cleveland Museum of Art · CC0",
+    "ratio": 1.304,
+    "author": "MagicPrompt",
+    "imageAuthor": "Camille Pissarro",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm153603",
+    "category": "人像",
+    "title": "暗绒珠饰",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|白色头纱沿黑色方领垂下，大袖口点缀细密金线，正面端坐}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1987.136",
+    "credit": "参考原作《Portrait of Machtelt Suijs》 · Maerten van Heemskerck · Cleveland Museum of Art · CC0",
+    "ratio": 0.866,
+    "author": "MagicPrompt",
+    "imageAuthor": "Maerten van Heemskerck",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155860",
+    "category": "人像",
+    "title": "烛边读信",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|红头巾女子回眸，烛光照亮手边的纸张，背景近乎全黑}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1991.163",
+    "credit": "参考原作《The Young Eastern Woman》 · Friedrich Amerling · Cleveland Museum of Art · CC0",
+    "ratio": 0.805,
+    "author": "MagicPrompt",
+    "imageAuthor": "Friedrich Amerling",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "mp7",
+    "category": "海报",
+    "title": "胶片展映",
+    "ratio": 0.7407407407407407,
+    "ref": false,
+    "prompt": "设计一张海报作品，主题是{{主题|秋季独立影展}}。三格连续胶片上月亮逐格向左移动，黑红绿纯色背景交替，底部排印 CINEMA。底色为{{底色|#fbdeb1}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "海报",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160289",
+    "category": "人像",
+    "title": "白裙长影",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|身着乳白长裙的女子立于古典门廊，裙摆与石柱共用柔和灰调}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1998.168",
+    "credit": "参考原作《Portrait of Lisa Colt Curtis》 · John Singer Sargent · Cleveland Museum of Art · CC0",
+    "ratio": 0.472,
+    "author": "MagicPrompt",
+    "imageAuthor": "John Singer Sargent",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm103366",
+    "category": "人像",
+    "title": "浅灰裙肖像",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|棕发女子在高背椅上略微侧身，灰白薄裙沿肩膀自然下落}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1921.428",
+    "credit": "参考原作《Elizabeth Beltzhoover Mason》 · Gilbert Stuart · Cleveland Museum of Art · CC0",
+    "ratio": 0.826,
+    "author": "MagicPrompt",
+    "imageAuthor": "Gilbert Stuart",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm140078",
+    "category": "空间",
+    "title": "牧场的远方",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|一株疏树位于右侧，浅色房舍沿远处坡面排开，前景用土黄小路引导视线}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1963.91",
+    "credit": "参考原作《La Cervara, the Roman Campagna》 · Jean Baptiste Camille Corot · Cleveland Museum of Art · CC0",
+    "ratio": 1.395,
+    "author": "MagicPrompt",
+    "imageAuthor": "Jean Baptiste Camille Corot",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm145450",
+    "category": "空间",
+    "title": "回廊的纵深",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|灰白教堂的连续拱门逐渐缩小，深色行人停在最亮的出口之前}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1971.1",
+    "credit": "参考原作《Interior of a Church》 · Emanuel de Witte · Cleveland Museum of Art · CC0",
+    "ratio": 0.865,
+    "author": "MagicPrompt",
+    "imageAuthor": "Emanuel de Witte",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm146148",
+    "category": "插画",
+    "title": "暮色果篮",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|篮中深紫色果实叠出三角轮廓，几枚果子散落在木桌边缘}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1971.47",
+    "credit": "参考原作《Basket of Plums》 · Anne Vallayer-Coster · Cleveland Museum of Art · CC0",
+    "ratio": 1.206,
+    "author": "MagicPrompt",
+    "imageAuthor": "Anne Vallayer-Coster",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm172815",
+    "category": "壁纸",
+    "title": "山谷雨幕",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|乌云压住蓝灰山岭，光束只照亮河湾旁的一小块嫩绿草地}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1922.684",
+    "credit": "参考原作《Mount Starr King, Yosemite》 · Albert Bierstadt · Cleveland Museum of Art · CC0",
+    "ratio": 1.477,
+    "author": "MagicPrompt",
+    "imageAuthor": "Albert Bierstadt",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm106088",
+    "category": "壁纸",
+    "title": "灰海白浪",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|冷灰海浪在黑色礁石间翻卷，泡沫以长而薄的白色线条表现}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1924.195",
+    "credit": "参考原作《Early Morning After a Storm at Sea》 · Winslow Homer · Cleveland Museum of Art · CC0",
+    "ratio": 1.658,
+    "author": "MagicPrompt",
+    "imageAuthor": "Winslow Homer",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm115405",
+    "category": "插画",
+    "title": "田野暖屋",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|浅橙房舍由浓绿高树环绕，晴空由多层方向不同的蓝色笔触组成}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1936.19",
+    "credit": "参考原作《The Pigeon Tower at Bellevue》 · Paul Cezanne · Cleveland Museum of Art · CC0",
+    "ratio": 1.245,
+    "author": "MagicPrompt",
+    "imageAuthor": "Paul Cezanne",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp8",
+    "category": "海报",
+    "title": "字体的重力",
+    "ratio": 0.819672131147541,
+    "ref": false,
+    "prompt": "设计一张海报作品，主题是{{主题|TYPE 字体展}}。蓝黑粗体单词 TYPE 纵向重复四次，逐行顺时针偏转，保持紧密负空间。底色为{{底色|#ffcc43}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "海报",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm135310",
+    "category": "壁纸",
+    "title": "两株白杨",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|两株金绿的高树从田埂直上蓝天，背景山坡铺满旋转的短线}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1958.32",
+    "credit": "参考原作《Two Poplars in the Alpilles near Saint-Rémy》 · Vincent van Gogh · Cleveland Museum of Art · CC0",
+    "ratio": 0.748,
+    "author": "MagicPrompt",
+    "imageAuthor": "Vincent van Gogh",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm135185",
+    "category": "插画",
+    "title": "橄榄林午后",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|弯曲的橄榄树干伸向浅蓝群山，橙黄土坡碎成跳动的色点}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1958.21",
+    "credit": "参考原作《Mount Sainte-Victoire》 · Paul Cezanne · Cleveland Museum of Art · CC0",
+    "ratio": 1.261,
+    "author": "MagicPrompt",
+    "imageAuthor": "Paul Cezanne",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm141935",
+    "category": "人像",
+    "title": "窗前绅士",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|黑衣绅士在棕色书房中坐定，左侧窗景只占一条窄缝}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1965.474",
+    "credit": "参考原作《Samuel Williams》 · Washington Allston · Cleveland Museum of Art · CC0",
+    "ratio": 0.786,
+    "author": "MagicPrompt",
+    "imageAuthor": "Washington Allston",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm135420",
+    "category": "壁纸",
+    "title": "白色花心",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|极近距离观察白色花瓣向左下汇聚的柔软曲线，边缘只留少量黑色}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1958.42",
+    "credit": "参考原作《Morning Glory with Black》 · Georgia O'Keeffe · Cleveland Museum of Art · CC0",
+    "ratio": 0.832,
+    "author": "MagicPrompt",
+    "imageAuthor": "Georgia O'Keeffe",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm129300",
+    "category": "人像",
+    "title": "银甲蓝绶带",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|侧面站立的人物佩戴蓝色绶带，暗银盔甲只在边缘反射天光}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1952.17",
+    "credit": "参考原作《George III》 · Benjamin West · Cleveland Museum of Art · CC0",
+    "ratio": 0.8,
+    "author": "MagicPrompt",
+    "imageAuthor": "Benjamin West",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm170235",
+    "category": "空间",
+    "title": "琳琅画室",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|小幅油画从墙脚密排至天花板，画架和座椅在前景交错}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2012.41",
+    "credit": "参考原作《The Artist's Studio》 · Johann Georg Platzer · Cleveland Museum of Art · CC0",
+    "ratio": 1.425,
+    "author": "MagicPrompt",
+    "imageAuthor": "Johann Georg Platzer",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm130391",
+    "category": "插画",
+    "title": "繁花静物",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|粉白花簇与深红花瓣堆叠在暗色石台上，枝叶从花瓶两侧垂下}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1953.155",
+    "credit": "参考原作《Spring Flowers》 · Claude Monet · Cleveland Museum of Art · CC0",
+    "ratio": 0.761,
+    "author": "MagicPrompt",
+    "imageAuthor": "Claude Monet",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm146416",
+    "category": "壁纸",
+    "title": "地平线残光",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|玫瑰色天光自乌云之间向外扩散，深褐色旷野在下方收束}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1972.119",
+    "credit": "参考原作《Noah:  The Eve of the Deluge》 · John Linnell · Cleveland Museum of Art · CC0",
+    "ratio": 1.52,
+    "author": "MagicPrompt",
+    "imageAuthor": "John Linnell",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp9",
+    "category": "社媒",
+    "title": "周末花市",
+    "ratio": 1,
+    "ref": false,
+    "prompt": "设计一张社媒作品，主题是{{主题|周日花市}}。八片红橙色圆头花瓣围绕黄心，下方宽字距写 SUNDAY MARKET。底色为{{底色|#f3eecb}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "社媒",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm130457",
+    "category": "空间",
+    "title": "树下街角",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|透过两株细树俯瞰浅褐人行道，行人以寥寥几笔蓝黑色表现}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1953.212",
+    "credit": "参考原作《Under the Trees (from \"The Public Gardens\")》 · Édouard Vuillard · Cleveland Museum of Art · CC0",
+    "ratio": 0.452,
+    "author": "MagicPrompt",
+    "imageAuthor": "Édouard Vuillard",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm125234",
+    "category": "壁纸",
+    "title": "海崖晴昼",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|平静的蓝色海面贯穿底部，右侧一段金色悬崖倒映在水中}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1947.196",
+    "credit": "参考原作《Low Tide at Pourville, near Dieppe, 1882》 · Claude Monet · Cleveland Museum of Art · CC0",
+    "ratio": 1.355,
+    "author": "MagicPrompt",
+    "imageAuthor": "Claude Monet",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm92936",
+    "category": "壁纸",
+    "title": "雪岸松林",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|雪地从前景延伸到深蓝海湾，黑松与远山构成两条错开的斜带}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1922.1132",
+    "credit": "参考原作《Maine Coast》 · Rockwell Kent · Cleveland Museum of Art · CC0",
+    "ratio": 1.306,
+    "author": "MagicPrompt",
+    "imageAuthor": "Rockwell Kent",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm172828",
+    "category": "插画",
+    "title": "归舟",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|一排停泊的小船以白色船头朝向观者，蓝色倒影随波浪断开}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1933.2291",
+    "credit": "参考原作《Holiday on the Hudson》 · George Luks · Cleveland Museum of Art · CC0",
+    "ratio": 1.197,
+    "author": "MagicPrompt",
+    "imageAuthor": "George Luks",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm125247",
+    "category": "人像",
+    "title": "领口的手",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|女士将手轻搭在深色衣领，脸颊泛暖，棕色背景保留可见笔痕}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1947.207",
+    "credit": "参考原作《Portrait of Isabella Brant》 · Peter Paul Rubens · Cleveland Museum of Art · CC0",
+    "ratio": 0.847,
+    "author": "MagicPrompt",
+    "imageAuthor": "Peter Paul Rubens",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm94979",
+    "category": "人像",
+    "title": "暗红工装",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|红褐马甲的男士戴深色软帽坐在桌前，双手与脸部构成亮色三角形}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1915.534",
+    "credit": "参考原作《Nathaniel Hurd》 · John Singleton Copley · Cleveland Museum of Art · CC0",
+    "ratio": 0.838,
+    "author": "MagicPrompt",
+    "imageAuthor": "John Singleton Copley",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm130496",
+    "category": "国风",
+    "title": "风竹瘦石",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|几枝墨竹从怪石后斜出，竹叶细长，转折处用浓墨顿笔}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1953.246",
+    "credit": "参考原作《Bamboo in the Wind》 · Puming (Xuechuang) · Cleveland Museum of Art · CC0",
+    "ratio": 0.611,
+    "author": "MagicPrompt",
+    "imageAuthor": "Puming (Xuechuang)",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149413",
+    "category": "国风",
+    "title": "团扇水岸",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|圆形绢面内沙洲层叠，远山只用两道淡墨，近岸点几株疏树}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1978.66",
+    "credit": "参考原作《River Village:  Fisherman's Joy》 · Zhao Mengfu · Cleveland Museum of Art · CC0",
+    "ratio": 1.045,
+    "author": "MagicPrompt",
+    "imageAuthor": "Zhao Mengfu",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp10",
+    "category": "社媒",
+    "title": "唱片日记",
+    "ratio": 1,
+    "ref": false,
+    "prompt": "设计一张社媒作品，主题是{{主题|本周循环播放的黑胶唱片}}。深蓝细密同心圆构成唱片纹路，中心明黄标签，左下角 ON REPEAT 和期数。底色为{{底色|#ee8051}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "社媒",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm147947",
+    "category": "国风",
+    "title": "石径入山",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|高耸山壁从右向左逐级推远，弯曲山道时隐时现}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1974.45",
+    "credit": "参考原作《The Hermit Xu You Resting by a Stream》 · Dai Jin · Cleveland Museum of Art · CC0",
+    "ratio": 0.546,
+    "author": "MagicPrompt",
+    "imageAuthor": "Dai Jin",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160135",
+    "category": "国风",
+    "title": "高松远岫",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|松树从画面右下的石台上直立，远峰与近树之间留整片雾气}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1997.93",
+    "credit": "参考原作《Fishermen-Hermits in Stream and Mountain》 · Zhao Yong · Cleveland Museum of Art · CC0",
+    "ratio": 0.488,
+    "author": "MagicPrompt",
+    "imageAuthor": "Zhao Yong",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm145426",
+    "category": "国风",
+    "title": "斜雨山居",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|斜线雨丝掠过屋檐和松林，山石在水雾里只留下深浅轮廓}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1970.76",
+    "credit": "参考原作《River Village in a Rainstorm》 · Lu Wenying · Cleveland Museum of Art · CC0",
+    "ratio": 0.614,
+    "author": "MagicPrompt",
+    "imageAuthor": "Lu Wenying",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm130940",
+    "category": "国风",
+    "title": "诗笺山水",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|纸面上方预留题诗空间，下方疏林、石岸与低矮茅屋构成横带}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1953.629",
+    "credit": "参考原作《Tall Bamboo and Distant Mountains, after Wang Meng》 · Wang Hui · Cleveland Museum of Art · CC0",
+    "ratio": 0.505,
+    "author": "MagicPrompt",
+    "imageAuthor": "Wang Hui",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm147930",
+    "category": "国风",
+    "title": "花间飞禽",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|绢本设色，红白花朵在古树根部盛开，数只小鸟自左侧掠入}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1974.31",
+    "credit": "参考原作《Birds Gather under the Spring Willow》 · Yin Hong · Cleveland Museum of Art · CC0",
+    "ratio": 0.788,
+    "author": "MagicPrompt",
+    "imageAuthor": "Yin Hong",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160133",
+    "category": "国风",
+    "title": "枯枝立轴",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|细瘦老树攀附在突出的山石上，干笔画皮，淡墨染苔}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1997.91",
+    "credit": "参考原作《Quails and Sparrows in an Autumn Scene》 · Wang Yuan · Cleveland Museum of Art · CC0",
+    "ratio": 0.547,
+    "author": "MagicPrompt",
+    "imageAuthor": "Wang Yuan",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160138",
+    "category": "国风",
+    "title": "峰峦册页",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|挤密的山峰以干涩皴线层叠，水口处刻意留白}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1997.96",
+    "credit": "参考原作《Streams and Mountains》 · Xu Ben · Cleveland Museum of Art · CC0",
+    "ratio": 0.586,
+    "author": "MagicPrompt",
+    "imageAuthor": "Xu Ben",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm142579",
+    "category": "国风",
+    "title": "破浪山崖",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|斜向高耸的断崖下翻起白浪，石面用细密平行皴线分块}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1966.31.8",
+    "credit": "参考原作《Reminiscences of Qinhuai River》 · Shitao · Cleveland Museum of Art · CC0",
+    "ratio": 0.894,
+    "author": "MagicPrompt",
+    "imageAuthor": "Shitao",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp11",
+    "category": "社媒",
+    "title": "晨间咖啡",
+    "ratio": 0.9302325581395349,
+    "ref": false,
+    "prompt": "设计一张社媒作品，主题是{{主题|早安拿铁}}。正俯视奶白小碟与咖啡杯，杯把向右，心形奶泡拉花，底部衬线字 Good morning。底色为{{底色|#bdcda4}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "社媒",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm143274",
+    "category": "国风",
+    "title": "访友图",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|白衣行者立在瘦石和斜枝之间，人物用细线勾勒，大片空地不设色}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1967.211",
+    "credit": "参考原作《The Second Coming of the Fifth Patriarch》 · Yintuoluo · Cleveland Museum of Art · CC0",
+    "ratio": 1.18,
+    "author": "MagicPrompt",
+    "imageAuthor": "Yintuoluo",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149658",
+    "category": "国风",
+    "title": "云石飞瀑",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|白色水流绕过几块钝圆巨石，边缘用淡褐与浓墨相接}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1979.50",
+    "credit": "参考原作《Nine Dragon Pool》 · Mei Qing · Cleveland Museum of Art · CC0",
+    "ratio": 0.483,
+    "author": "MagicPrompt",
+    "imageAuthor": "Mei Qing",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160136",
+    "category": "国风",
+    "title": "松林山径",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|横向山脊上密植松树，用疏朗的山道连接前后层次}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1997.94",
+    "credit": "参考原作《Writing Books under the Pine Trees》 · Wang Meng · Cleveland Museum of Art · CC0",
+    "ratio": 1.422,
+    "author": "MagicPrompt",
+    "imageAuthor": "Wang Meng",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm129859",
+    "category": "国风",
+    "title": "青山绕寺",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|苍绿色山峰从浓密树林后升起，屋檐隐入层层树冠}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1952.283",
+    "credit": "参考原作《The Haven of the Peach-Blossom Spring》 · Shi Rui · Cleveland Museum of Art · CC0",
+    "ratio": 0.951,
+    "author": "MagicPrompt",
+    "imageAuthor": "Shi Rui",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm140441",
+    "category": "国风",
+    "title": "雪岸林亭",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|黑色树干和白色河岸交错，远处山坡淡到几乎融入纸面}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1964.371.1",
+    "credit": "参考原作《Distant View of Tiger Hill from the Canal Mooring, from Twelve Views of Tiger Hill, Suzhou》 · Shen Zhou · Cleveland Museum of Art · CC0",
+    "ratio": 1.272,
+    "author": "MagicPrompt",
+    "imageAuthor": "Shen Zhou",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm143237",
+    "category": "国风",
+    "title": "枝头浅粉",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|左右两簇嫩绿枝叶伸入空白绢面，点缀细小粉花}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1967.192",
+    "credit": "参考原作《Herbaceous Peony》 · Yun Shouping · Cleveland Museum of Art · CC0",
+    "ratio": 0.614,
+    "author": "MagicPrompt",
+    "imageAuthor": "Yun Shouping",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm136950",
+    "category": "国风",
+    "title": "孤舟远影",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|圆形构图中一角岩石压低，水天一色，远处只留细小帆影}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1961.421.1",
+    "credit": "参考原作《Scholar Reclining and Watching Rising Clouds, Poem by Wang Wei》 · Ma Lin · Cleveland Museum of Art · CC0",
+    "ratio": 1.205,
+    "author": "MagicPrompt",
+    "imageAuthor": "Ma Lin",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm132841",
+    "category": "国风",
+    "title": "淡青行旅",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|淡青山谷之间一名行者沿坡而上，树冠稀疏，远山只勾一遍}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1955.302.8",
+    "credit": "参考原作《Album of Seasonal Landscapes, Leaf H (previous leaf 8)》 · Xiao Yuncong · Cleveland Museum of Art · CC0",
+    "ratio": 0.758,
+    "author": "MagicPrompt",
+    "imageAuthor": "Xiao Yuncong",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp12",
+    "category": "社媒",
+    "title": "散步清单",
+    "ratio": 0.8333333333333334,
+    "ref": false,
+    "prompt": "设计一张社媒作品，主题是{{主题|城市漫步路线}}。顶部写 SLOW WALK。四色圆点依次配河流、书店、花车和日落的英文名，清单等距排布。底色为{{底色|#fff7df}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "社媒",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111789",
+    "category": "国风",
+    "title": "江渚暮色",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|褐色扇面中两岸压低，江上几缕淡云浮在空阔水面}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1930.314",
+    "credit": "参考原作《The Autumn Hunt》 · Chen Juzhong · Cleveland Museum of Art · CC0",
+    "ratio": 1.056,
+    "author": "MagicPrompt",
+    "imageAuthor": "Chen Juzhong",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm140452",
+    "category": "空间",
+    "title": "悬崖楼阁",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|飞挑的多层屋檐从右边山壁伸向云海，对岸山尖隐约可见}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1964.371.9",
+    "credit": "参考原作《The Thousand Acres of Clouds, from Twelve Views of Tiger Hill, Suzhou》 · Shen Zhou · Cleveland Museum of Art · CC0",
+    "ratio": 1.353,
+    "author": "MagicPrompt",
+    "imageAuthor": "Shen Zhou",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm145010",
+    "category": "国风",
+    "title": "衣纹白描",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|以连绵细线画长袍人物，衣褶随步伐弯折，背景保留绢色}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1970.2",
+    "credit": "参考原作《Shakyamuni Emerging from the Mountains》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.447,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm132926",
+    "category": "国风",
+    "title": "江上渡船",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|横向水面与远山平行展开，岸边柳树旁一只小舟轻轻靠近}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1955.37.4",
+    "credit": "参考原作《Landscape Album in Various Styles: The Stream of Wuling》 · Zha Shibiao · Cleveland Museum of Art · CC0",
+    "ratio": 1.269,
+    "author": "MagicPrompt",
+    "imageAuthor": "Zha Shibiao",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm132840",
+    "category": "国风",
+    "title": "高台古木",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|巨石自平地直起，顶端数棵松树彼此倾斜，远岸只施浅蓝}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1955.302.7",
+    "credit": "参考原作《Album of Seasonal Landscapes, Leaf G (previous leaf 7)》 · Xiao Yuncong · Cleveland Museum of Art · CC0",
+    "ratio": 0.759,
+    "author": "MagicPrompt",
+    "imageAuthor": "Xiao Yuncong",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm132835",
+    "category": "国风",
+    "title": "墨峰层叠",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|三座浓淡不同的山峰叠在近景树梢之后，山脚虚化成云}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1955.302.2",
+    "credit": "参考原作《Album of Seasonal Landscapes, Leaf D (previous leaf 2)》 · Xiao Yuncong · Cleveland Museum of Art · CC0",
+    "ratio": 0.756,
+    "author": "MagicPrompt",
+    "imageAuthor": "Xiao Yuncong",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149615",
+    "category": "国风",
+    "title": "石上花团",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|半圆花簇沿长茎高低错落，石块以宽而湿的淡墨表现体积}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1979.27.1.9",
+    "credit": "参考原作《Paintings after Ancient Masters: Chrysanthemum and Rock》 · Chen Hongshou · Cleveland Museum of Art · CC0",
+    "ratio": 0.877,
+    "author": "MagicPrompt",
+    "imageAuthor": "Chen Hongshou",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149125",
+    "category": "国风",
+    "title": "游鲤浅滩",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|褐绿浅滩上几尾鲤鱼跃出水面，水草在上方向一侧倾斜}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1977.55",
+    "credit": "参考原作《Leaping Carp》 · Liu Jie · Cleveland Museum of Art · CC0",
+    "ratio": 0.569,
+    "author": "MagicPrompt",
+    "imageAuthor": "Liu Jie",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp13",
+    "category": "品牌",
+    "title": "拱门字标",
+    "ratio": 1,
+    "ref": false,
+    "prompt": "设计一张品牌作品，主题是{{主题|ARCH 建筑工作室}}。以两层同心米色半圆做门拱，几何图形下配大写衬线英文 ARCH。底色为{{底色|#0c5949}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "品牌",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152830",
+    "category": "国风",
+    "title": "行者长卷",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|人物手持细杖回望，衣襟和裤脚以清瘦墨线顺势勾出}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1985.71.6",
+    "credit": "参考原作《Su Dongpo》 · Min Zhen · Cleveland Museum of Art · CC0",
+    "ratio": 0.641,
+    "author": "MagicPrompt",
+    "imageAuthor": "Min Zhen",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm139830",
+    "category": "国风",
+    "title": "烟树平沙",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|河岸和远林笼在深浅两重烟雾中，近水以横向干笔轻擦}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1963.588",
+    "credit": "参考原作《Cottages in a Misty Grove in Autumn》 · Li Anzhong · Cleveland Museum of Art · CC0",
+    "ratio": 1.202,
+    "author": "MagicPrompt",
+    "imageAuthor": "Li Anzhong",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm139824",
+    "category": "国风",
+    "title": "林间雅集",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|圆幅中几个人物散坐在老树与巨石之间，人物小于树冠}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1963.582",
+    "credit": "参考原作《The Knickknack Peddler》 · Li Song · Cleveland Museum of Art · CC0",
+    "ratio": 1.059,
+    "author": "MagicPrompt",
+    "imageAuthor": "Li Song",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149608",
+    "category": "国风",
+    "title": "古道驮马",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|旅人牵着棕马行经树下，近景坡石用浅青与赭色相间}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1979.27.1.2",
+    "credit": "参考原作《Paintings after Ancient Masters: Laozi Riding an Ox》 · Chen Hongshou · Cleveland Museum of Art · CC0",
+    "ratio": 0.907,
+    "author": "MagicPrompt",
+    "imageAuthor": "Chen Hongshou",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm148235",
+    "category": "国风",
+    "title": "松下听泉",
+    "ref": false,
+    "prompt": "在熟宣上创作东方绘画册页，笔墨松紧交替。{{画面|盘曲古松横穿陡峭石壁，白色溪流自岩缝垂落}}。用干笔勾线、湿笔晕染，淡色控制在三种以内，保留未着墨的纸面和自然纤维，不临摹题款和印章。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "可调整墨色与留白，生成新的册页构图。",
+    "source": "https://clevelandart.org/art/1975.22.10",
+    "credit": "参考原作《Album of Miscellaneous Subjects, Leaf 10》 · Fan Qi · Cleveland Museum of Art · CC0",
+    "ratio": 0.974,
+    "author": "MagicPrompt",
+    "imageAuthor": "Fan Qi",
+    "license": "CC0-1.0",
+    "tags": [
+      "国风",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm149073",
+    "category": "空间",
+    "title": "月下庭院",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|一株弯曲的树跨过屋脊，低矮围栏将褐色院落分成前后两层}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1977.199",
+    "credit": "参考原作《Listening to the Qin》 · Tang Yin · Cleveland Museum of Art · CC0",
+    "ratio": 0.749,
+    "author": "MagicPrompt",
+    "imageAuthor": "Tang Yin",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155665",
+    "category": "电商",
+    "title": "双柄黑陶",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|黑地双耳杯腹刻画土红人物，口沿与足部用两道细光分离}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1991.1",
+    "credit": "参考原作《Red-Figure Calyx-Krater (Mixing Vessel): Medea in Chariot (A); Telephos with Baby Orestes (B)》 · Policoro Painter · Cleveland Museum of Art · CC0",
+    "ratio": 0.901,
+    "author": "MagicPrompt",
+    "imageAuthor": "Policoro Painter",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm137198",
+    "category": "电商",
+    "title": "青花罐",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|青花缠枝沿鼓起的白瓷罐身环绕，罐口内壁也要可见}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1962.154",
+    "credit": "参考原作《Jar with Lion-Head Handles》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.061,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp14",
+    "category": "品牌",
+    "title": "双叶茶标",
+    "ratio": 0.9345794392523364,
+    "ref": false,
+    "prompt": "设计一张品牌作品，主题是{{主题|LEAF 茶叶包装}}。左右两片绿色椭圆茶叶向内弯曲，中心形成细长负空间，下面放粗体字标 LEAF。底色为{{底色|#f4e9cd}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "品牌",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm137298",
+    "category": "空间",
+    "title": "琉璃拱门",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|蓝绿拼花墙面中心凹入尖顶拱门，纹样向中心逐级缩小}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1962.23",
+    "credit": "参考原作《Prayer Niche (Mihrab)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.851,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152017",
+    "category": "电商",
+    "title": "粗陶古器",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|烧制粗陶上宽下窄，口沿立着一圈镂空泥塑，侧光强调孔隙}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1984.68",
+    "credit": "参考原作《Fire-flame Cooking Vessel (Ka'en Doki)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.871,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm146147",
+    "category": "电商",
+    "title": "黑釉圆罐",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|肩部一圈赤褐纹饰包围深黑圆腹，留出暗哑反光}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1971.46",
+    "credit": "参考原作《Black-Figure Dinos (Mixing Vessel): Warships (Int.); Heroic Scenes (Top)》 · Antimenes Painter · Cleveland Museum of Art · CC0",
+    "ratio": 1.29,
+    "author": "MagicPrompt",
+    "imageAuthor": "Antimenes Painter",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm134843",
+    "category": "电商",
+    "title": "青釉浅碗",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|水平低机位看浅绿色椭圆碗沿，底部投下柔软扁影}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1957.40",
+    "credit": "参考原作《Brush Washer》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.871,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm110059",
+    "category": "电商",
+    "title": "黑陶长颈瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|黑色细颈器物正面以赤色线描人物装饰，光束落在弧肩}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1928.660",
+    "credit": "参考原作《Red-Figure Lekythos (Oil Vessel): Warrior Cutting Hair》 · Oionokles Painter · Cleveland Museum of Art · CC0",
+    "ratio": 0.6,
+    "author": "MagicPrompt",
+    "imageAuthor": "Oionokles Painter",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm145937",
+    "category": "电商",
+    "title": "粉彩花鸟",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|白色细颈花瓶绘金色长尾鸟与粉花，器物底部只留薄影}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1971.145",
+    "credit": "参考原作《Vase with Golden Pheasants》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.666,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm125978",
+    "category": "电商",
+    "title": "茶盏侧影",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|黑茶盏口缘向外张开，边沿绕一丝金光，底足几乎融入暗部}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1948.206",
+    "credit": "参考原作《Tea Bowl》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.435,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm144965",
+    "category": "电商",
+    "title": "橙陶双耳",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|橙色陶壶两侧各一个环耳，腹部围绕黑色叙事剪影}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1970.16",
+    "credit": "参考原作《Black-Figure Neck-Amphora (Storage Vessel): Herakles and Nemean Lion (A); Dionysos, Satyrs, and Maenads (B)》 · Painter of Berlin 1899 · Cleveland Museum of Art · CC0",
+    "ratio": 0.647,
+    "author": "MagicPrompt",
+    "imageAuthor": "Painter of Berlin 1899",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp15",
+    "category": "品牌",
+    "title": "折纸飞鸟",
+    "ratio": 1.0309278350515463,
+    "ref": false,
+    "prompt": "设计一张品牌作品，主题是{{主题|飞鸟旅行社}}。三角形白纸折成向右上飞的鸟，加一个黄色阴影面，下方英文 FLIGHT。底色为{{底色|#2458c5}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "品牌",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm153383",
+    "category": "电商",
+    "title": "黑线白瓷",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|饱满的白瓷球罐绘深褐色自由曲线，立面照出釉面细小瑕疵}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1986.69",
+    "credit": "参考原作《Jar with Dragon and Clouds Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.114,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm104769",
+    "category": "品牌",
+    "title": "盘面徽章",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|以黄蓝圆盘为边框，中心安排浅衣人物剪影，放射线均分外圈}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1923.1096",
+    "credit": "参考原作《Bella Donna Charger》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.014,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155454",
+    "category": "电商",
+    "title": "雕花笔筒",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|深褐圆筒表面布满浅浮雕，以擦过表面的侧光点亮凸起}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1990.180",
+    "credit": "参考原作《Vessel with Ballplayer》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.8,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm159277",
+    "category": "电商",
+    "title": "小兽盖罐",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|蹲伏小兽立在圆锥盖顶，陶罐腹部的一道砖红横纹贯穿画面}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1995.72",
+    "credit": "参考原作《Lidded Bowl with Iguana》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.081,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm140434",
+    "category": "电商",
+    "title": "和服瓷偶",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|红白细纹长袍包裹直立小人偶，腰带以冷色跳出}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1964.366",
+    "credit": "参考原作《Standing Figure of a Beauty》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.617,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm148849",
+    "category": "电商",
+    "title": "高足陶盘",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|褐色高足盘从中间向两端扬起，盘底两只圆眼正对镜头}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1976.89",
+    "credit": "参考原作《Red-Figure Eye Cup: Warriors (A), Musician and Youths (B)》 · Psiax、Group of Leipzig T 3599 · Cleveland Museum of Art · CC0",
+    "ratio": 1.748,
+    "author": "MagicPrompt",
+    "imageAuthor": "Psiax、Group of Leipzig T 3599",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm153401",
+    "category": "电商",
+    "title": "龙纹高罐",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|雾蓝龙纹环绕白瓷鼓肩，下部收窄处排一圈长叶}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1986.85",
+    "credit": "参考原作《Jar with Dragon Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.761,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm156896",
+    "category": "电商",
+    "title": "古陶长流",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|细足托起舟形陶器，左侧长流与两根立柱形成不对称轮廓}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1993.1",
+    "credit": "参考原作《Italo-Geometric Bird Askos (Oil Vessel): Hunter (Herakles?) and Stag》 · Bisenzio Class · Cleveland Museum of Art · CC0",
+    "ratio": 1.335,
+    "author": "MagicPrompt",
+    "imageAuthor": "Bisenzio Class",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp16",
+    "category": "壁纸",
+    "title": "层岩浮光",
+    "ratio": 0.6451612903225806,
+    "ref": false,
+    "prompt": "设计一张壁纸作品，主题是{{主题|红日下的沙丘}}。六层波浪形沙丘由橙逐渐过渡到深紫，右上角一轮红日，保持天空纯净。底色为{{底色|#fcdaaa}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "壁纸",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm123616",
+    "category": "电商",
+    "title": "双耳青瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|浅青瓶口的两根长耳弯成拱形，瓶肩高光平滑不断}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1944.190",
+    "credit": "参考原作《Amphora Vase》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.671,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm164437",
+    "category": "电商",
+    "title": "大耳小兽",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|两只夸张的大耳朵向左右展开，陶塑小兽面部孔洞保持深黑}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2005.6",
+    "credit": "参考原作《Big-Eared Brown Bat Vessel》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.798,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm154403",
+    "category": "电商",
+    "title": "蓝花梅瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|白瓷梅瓶上细长蓝枝由下而上生长，瓶口微微外撇}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1989.117",
+    "credit": "参考原作《Vase with Bird and Flower Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.811,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm134923",
+    "category": "品牌",
+    "title": "冰裂釉纹",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|俯拍淡青色圆盘，细碎裂纹从中心扩散，深色边缘细如一线}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1957.48",
+    "credit": "参考原作《Basin》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.996,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm103681",
+    "category": "电商",
+    "title": "雾绿净瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|灰绿色梨形净瓶肩部伸出短小斜嘴，修长瓶颈竖直}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1921.631",
+    "credit": "参考原作《Water Ewer for Rituals (Kundika) with Incised Parrot Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.652,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm137127",
+    "category": "品牌",
+    "title": "蟠龙盘纹",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|浅绿色圆盘中央一条棕色浮雕龙盘绕，边缘留一圈等距装饰}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1961.92",
+    "credit": "参考原作《Plate with Relief Dragon among Clouds》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.007,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm141290",
+    "category": "电商",
+    "title": "瓷塑手柄",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|白釉瓷塑的头部向右探出，身体形成水平弧线，少量红色装饰}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1964.514",
+    "credit": "参考原作《Cane Handle (Poignée de canne)》 · Saint Cloud Porcelain Factory · Cleveland Museum of Art · CC0",
+    "ratio": 1.3,
+    "author": "MagicPrompt",
+    "imageAuthor": "Saint Cloud Porcelain Factory",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm106465",
+    "category": "电商",
+    "title": "黑陶酒器",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|下窄上宽的黑色双柄酒器以浅橙人物作环形装饰}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1924.534",
+    "credit": "参考原作《Red-Figure Bell Krater (Mixing Vessel): Aphrodite and Eros》 · Graz Painter · Cleveland Museum of Art · CC0",
+    "ratio": 0.773,
+    "author": "MagicPrompt",
+    "imageAuthor": "Graz Painter",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp17",
+    "category": "壁纸",
+    "title": "折射光谱",
+    "ratio": 0.6410256410256411,
+    "ref": false,
+    "prompt": "设计一张壁纸作品，主题是{{主题|冷色渐变光栅}}。一组斜向胶囊形半透明色条从薄荷青过渡到紫红，构成倾斜的矩形光窗。底色为{{底色|#17293c}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "壁纸",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm399499",
+    "category": "品牌",
+    "title": "卷发面具",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|圆脸浮雕作主标，卷曲发束环绕夸张笑脸，保留砂岩颗粒}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/2021.3",
+    "credit": "参考原作《Gorgoneion Antefix (Ornamental Roof Tile)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.03,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm140164",
+    "category": "电商",
+    "title": "白瓷花口杯",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|白釉杯口卷成花边，左侧环柄只用反射亮线勾勒}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1964.163",
+    "credit": "参考原作《Fluted Cup with Dragon Handle》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.31,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm125700",
+    "category": "电商",
+    "title": "双杯套组",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|两只相同花纹的白底小杯并置，杯脚对齐，阴影彼此分开}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1947.60",
+    "credit": "参考原作《Pair of Bottle Coolers (seaux à rafraîchir)》 · Villeroy Factory、Mennecy- Villeroy Factory · Cleveland Museum of Art · CC0",
+    "ratio": 1.681,
+    "author": "MagicPrompt",
+    "imageAuthor": "Villeroy Factory、Mennecy- Villeroy Factory",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm98798",
+    "category": "电商",
+    "title": "青釉梅瓶",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|灰绿色梅瓶丰肩细腰，釉面保留均匀的斑驳结晶}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1918.472",
+    "credit": "参考原作《Prunus Vase with Inlaid Lotus and Reed Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.747,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm117714",
+    "category": "电商",
+    "title": "繁花果碗",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|低矮白碗的深蓝波浪边下方铺满粉红小花}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1938.331",
+    "credit": "参考原作《Punch Bowl》 · Worcester Porcelain Factory · Cleveland Museum of Art · CC0",
+    "ratio": 1.25,
+    "author": "MagicPrompt",
+    "imageAuthor": "Worcester Porcelain Factory",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm153402",
+    "category": "电商",
+    "title": "山水茶罐",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|方形瓷罐正面画蓝色山水，方盖边与罐肩严格平行}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1986.86",
+    "credit": "参考原作《Square-shaped Bottle with the Scenery of the Han River》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.097,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm117918",
+    "category": "品牌",
+    "title": "猎鹰纹盘",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|蓝绿色猎鹰在米白圆盘内低头回望，双翼弯成半圈}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1938.7",
+    "credit": "参考原作《Dish with Falcon Attacking a Water Bird》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.039,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm140309",
+    "category": "品牌",
+    "title": "芦苇浅盘",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|青白底色上几组蓝色芦苇斜向交错，盘面右上留白}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1964.271",
+    "credit": "参考原作《Dish with Reeds and Mist》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.087,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp18",
+    "category": "插画",
+    "title": "雪夜灯塔",
+    "ratio": 0.7843137254901961,
+    "ref": false,
+    "prompt": "设计一张插画作品，主题是{{主题|雪夜孤独的灯塔}}。蓝色海岬上白塔配红顶黄窗，左上悬月，夜空散落细雪。底色为{{底色|#112854}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "插画",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm123585",
+    "category": "电商",
+    "title": "瓜棱青瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|竖向瓣纹从细颈滑向圆腹，青釉高光逐瓣变暗}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1944.164",
+    "credit": "参考原作《Vase in the Form of a Melon》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.773,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm98773",
+    "category": "电商",
+    "title": "细颈玉壶",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|长颈灰白瓶肩线平缓，腹部仅点缀几朵低对比暗花}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1918.454",
+    "credit": "参考原作《Bottle with Chrysanthemum Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.646,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm149955",
+    "category": "电商",
+    "title": "海浪浮雕",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|奶白罐身缠绕海浪浮雕，斜侧光照出波涛与卷云层次}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1980.186",
+    "credit": "参考原作《Vase (Meiping) with Waves》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.746,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm98749",
+    "category": "电商",
+    "title": "青瓷托盏",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|灰青色圆形托座中间微微凸起，宽盘边保持纤薄}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1918.430",
+    "credit": "参考原作《Floral-shaped Cup Stand》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.341,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm141928",
+    "category": "电商",
+    "title": "花冠白瓶",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|圆润象牙白瓶身上方收成一根细颈，瓶口变成花冠}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1965.468",
+    "credit": "参考原作《Phoenix-Headed Ewer》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.673,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm140301",
+    "category": "电商",
+    "title": "青花飞鸟",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|蓝色飞鸟与宽叶围绕罐身，颈部以两排几何纹收边}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1964.266",
+    "credit": "参考原作《Large Jar with Peonies, Orchids, and Chrysanthemums》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.877,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm152003",
+    "category": "电商",
+    "title": "白鸡瓷塑",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|紧凑白釉母鸡与幼雏依偎，尾羽用几处黑色短线刻画}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1984.58",
+    "credit": "参考原作《Hen and Chicks Covered Tureen on Stand》 · Chelsea Porcelain Factory · Cleveland Museum of Art · CC0",
+    "ratio": 1.304,
+    "author": "MagicPrompt",
+    "imageAuthor": "Chelsea Porcelain Factory",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm98745",
+    "category": "电商",
+    "title": "莲瓣高杯",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|淡绿高脚杯的边缘由八瓣圆润莲瓣组成，杯身半透}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1918.427",
+    "credit": "参考原作《Floral-shaped Cup with Incised Chrysanthemum Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.033,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp19",
+    "category": "电商",
+    "title": "橘子汽水",
+    "ratio": 0.851063829787234,
+    "ref": false,
+    "prompt": "设计一张电商作品，主题是{{主题|FIZZ 橘子汽水}}。米白色易拉罐微向右倾，正面圆形橙子图案配墨绿色大字 FIZZ，背后巨大橙色日轮。底色为{{底色|#ffbe51}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "电商",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm153142",
+    "category": "电商",
+    "title": "斜纹陶罐",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|深棕色矮圆罐上留几条粗糙乳白斜带，口沿有自然缺口}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1986.14",
+    "credit": "参考原作《Jar》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.089,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm151490",
+    "category": "品牌",
+    "title": "蓝金盘饰",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|钴蓝与金线围出扇贝形边框，中心白地上画一只小动物}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1983.55",
+    "credit": "参考原作《Footed Dish (soucoupe à pied)》 · Sèvres Porcelain Factory、Etienne Evans · Cleveland Museum of Art · CC0",
+    "ratio": 1.064,
+    "author": "MagicPrompt",
+    "imageAuthor": "Sèvres Porcelain Factory、Etienne Evans",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm154270",
+    "category": "电商",
+    "title": "角形陶杯",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|橙色陶杯弯成羊角造型，上端有环柄，侧边突出卷曲羊角}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1988.8",
+    "credit": "参考原作《Red-Figure Ram-Head Rhyton (Drinking Vessel): Symposiasts; Satyr and Maenad》 · Brygos Painter · Cleveland Museum of Art · CC0",
+    "ratio": 1.173,
+    "author": "MagicPrompt",
+    "imageAuthor": "Brygos Painter",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm98761",
+    "category": "电商",
+    "title": "玉色圆钵",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|低矮青绿色圆钵以宽厚内收口沿强调触感，背景明度略高}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1918.442",
+    "credit": "参考原作《Bowl》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.353,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm103677",
+    "category": "电商",
+    "title": "素釉茶壶",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|灰绿色细嘴壶与大环柄左右相对，直筒壶颈对准中轴}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1921.628",
+    "credit": "参考原作《Wine Pot with Incised Lotus Design》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.984,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm142459",
+    "category": "电商",
+    "title": "芦笋瓷雕",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|一束青绿芦笋横放，笋尖朝右，左端由乳白逐渐过渡到嫩绿}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1966.229",
+    "credit": "参考原作《Box in the Form of Asparagus》 · Sceaux Factory · Cleveland Museum of Art · CC0",
+    "ratio": 1.616,
+    "author": "MagicPrompt",
+    "imageAuthor": "Sceaux Factory",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm99259",
+    "category": "电商",
+    "title": "黑陶白绘",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|暗灰扁壶两侧各一细长把手，正面白色枝条与人影相连}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1918.823",
+    "credit": "参考原作《Portland Vase》 · Josiah Wedgwood and Sons · Cleveland Museum of Art · CC0",
+    "ratio": 0.8,
+    "author": "MagicPrompt",
+    "imageAuthor": "Josiah Wedgwood and Sons",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm106697",
+    "category": "品牌",
+    "title": "银线圆纹",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|黑白镂空圆纹中部为花心，向外层层展开精细枝叶}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1924.742",
+    "credit": "参考原作《Ceramic dish with deer, phoenix, and lotus blossoms》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.181,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp20",
+    "category": "图表",
+    "title": "七日访问量",
+    "ratio": 1.0309278350515463,
+    "ref": false,
+    "prompt": "设计一张图表作品，主题是{{主题|一周访问量柱状图}}。七根等宽圆角柱按周一到周日排列，高度依次 84、131、73、156、122、185、146，周六用橙色突出，其余蓝色，顶部写 Weekly visits。底色为{{底色|#fff7df}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "图表",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm93173",
+    "category": "电商",
+    "title": "夜光墨水瓶",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|深色矮瓶上分布蓝绿虹彩，肩部一丝金边引出瓶口}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2018.289",
+    "credit": "参考原作《Poppy Inkwell》 · Clara Wolcott Driscoll、Tiffany Glass & Decorating Company、Tiffany Studios · Cleveland Museum of Art · CC0",
+    "ratio": 1.306,
+    "author": "MagicPrompt",
+    "imageAuthor": "Clara Wolcott Driscoll、Tiffany Glass & Decorating Company、Tiffany Studios",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm144663",
+    "category": "电商",
+    "title": "雾面刻花瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|乳白玻璃球腹上刻有细小植物纹，瓶颈像一段透明冰块}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1969.287",
+    "credit": "参考原作《Hookah Bowl》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.108,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm144662",
+    "category": "电商",
+    "title": "紫星玻璃",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|透明圆瓶上蓝紫星花按经纬线排列，打光避免花纹重影}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1969.286",
+    "credit": "参考原作《Hookah Base》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.101,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm144917",
+    "category": "电商",
+    "title": "蓝琥珀",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|倒扣的琥珀色玻璃器上方缠绕一圈电蓝色，中心落入暗红}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1970.127",
+    "credit": "参考原作《Covered Box》 · Louis Comfort Tiffany、Tiffany Glass & Decorating Company · Cleveland Museum of Art · CC0",
+    "ratio": 1.215,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis Comfort Tiffany、Tiffany Glass & Decorating Company",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm93176",
+    "category": "电商",
+    "title": "蜂蜜波纹",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|浅黄玻璃碗边缘起伏，内部金色丝带随曲面折射}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2023.129",
+    "credit": "参考原作《Bowl》 · Tiffany Glass & Decorating Company · Cleveland Museum of Art · CC0",
+    "ratio": 1.293,
+    "author": "MagicPrompt",
+    "imageAuthor": "Tiffany Glass & Decorating Company",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm93155",
+    "category": "电商",
+    "title": "银柄杯",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|透明直筒杯下半部嵌入雕花银托，右侧细柄形成回环}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2021.156",
+    "credit": "参考原作《Tea Cup and Holder》 · House of Fabergé · Cleveland Museum of Art · CC0",
+    "ratio": 0.857,
+    "author": "MagicPrompt",
+    "imageAuthor": "House of Fabergé",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm112277",
+    "category": "品牌",
+    "title": "靛蓝手环",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|深蓝半透明环形饰品带有乳白斑纹，椭圆内孔完整露出}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1930.701",
+    "credit": "参考原作《Bracelet》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.658,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm136303",
+    "category": "电商",
+    "title": "金绿虹彩",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|细腰橄榄形瓶表面有金绿羽状纹，瓶肩闪烁紫金渐变}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1960.186",
+    "credit": "参考原作《Vase》 · Louis Comfort Tiffany、Tiffany Glass & Decorating Company · Cleveland Museum of Art · CC0",
+    "ratio": 0.733,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis Comfort Tiffany、Tiffany Glass & Decorating Company",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "mp21",
+    "category": "图表",
+    "title": "时间预算",
+    "ratio": 0.9852216748768473,
+    "ref": false,
+    "prompt": "设计一张图表作品，主题是{{主题|时间预算环形图}}。用蓝红黄三种扇形按五比三比二排列，中心显示 50%，顶部标题 Time budget。底色为{{底色|#eceffa}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "图表",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm144919",
+    "category": "品牌",
+    "title": "夜空圆盘",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|靛蓝盘面中心一团玫瑰红虹彩，外围点少量翠绿}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1970.127.b",
+    "credit": "参考原作《Cover for a Box》 · Louis Comfort Tiffany、Tiffany Glass & Decorating Company · Cleveland Museum of Art · CC0",
+    "ratio": 1.16,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis Comfort Tiffany、Tiffany Glass & Decorating Company",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm159994",
+    "category": "电商",
+    "title": "金箔长瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|金色梨形瓶身有一条扭曲暗线，颈部的高光延伸到瓶底}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1997.260",
+    "credit": "参考原作《Vase》 · Louis Comfort Tiffany、Tiffany Studios · Cleveland Museum of Art · CC0",
+    "ratio": 0.787,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis Comfort Tiffany、Tiffany Studios",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm167883",
+    "category": "电商",
+    "title": "聚光金盏",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|黑色环境中一道水平光照亮琥珀色竖棱小碗}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2009.474",
+    "credit": "参考原作《Ribbed Glass Bowl》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.916,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm375092",
+    "category": "电商",
+    "title": "银色杯托",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|银色托架从弧形手柄延伸，纤细浮雕在灰色背景下投出碎影}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2021.156.a",
+    "credit": "参考原作《Tea Cup Holder》 · House of Fabergé · Cleveland Museum of Art · CC0",
+    "ratio": 1.166,
+    "author": "MagicPrompt",
+    "imageAuthor": "House of Fabergé",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm125318",
+    "category": "电商",
+    "title": "红宝石杯",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|高脚杯带尖顶盖，酒红色玻璃从中心亮红过渡到深色边缘}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1947.274",
+    "credit": "参考原作《Covered Cup》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.599,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm94984",
+    "category": "电商",
+    "title": "碧色浅碗",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|半透明绿色碗面带不规则凹点，光穿过底部形成浅绿光斑}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1915.537",
+    "credit": "参考原作《Shallow Ribbed Bowl》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.567,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm142657",
+    "category": "电商",
+    "title": "紫雾花器",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|细足大腹的玻璃花器上紫色与青色纹路向下汇聚}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1966.380",
+    "credit": "参考原作《Vase》 · Louis Comfort Tiffany、Tiffany Studios · Cleveland Museum of Art · CC0",
+    "ratio": 0.68,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis Comfort Tiffany、Tiffany Studios",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm135710",
+    "category": "电商",
+    "title": "海盐蓝碗",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|浅蓝透明碗上细密斜切纹折射亮点，投影向右延展}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1959.250",
+    "credit": "参考原作《Shallow Ribbed Bowl》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.957,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp22",
+    "category": "图表",
+    "title": "三阶漏斗",
+    "ratio": 0.9090909090909091,
+    "ref": false,
+    "prompt": "设计一张图表作品，主题是{{主题|转化率漏斗}}。三条居中圆角横条宽度由上至下递减，蓝绿橙三色，白字标记 100%、68%、36%。底色为{{底色|#17293c}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "图表",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm144900",
+    "category": "品牌",
+    "title": "墨绿波带",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|深绿色圆瓶上两道金色波带斜穿，瓶身中部留出纯色区}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1970.116",
+    "credit": "参考原作《Vase》 · Louis Comfort Tiffany、Tiffany Glass & Decorating Company · Cleveland Museum of Art · CC0",
+    "ratio": 0.812,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis Comfort Tiffany、Tiffany Glass & Decorating Company",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm148319",
+    "category": "电商",
+    "title": "花茎高杯",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|细长金色杯梗托住一朵开口朝上的黄花，深灰背景}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1975.46",
+    "credit": "参考原作《Vase》 · Louis Comfort Tiffany、Tiffany Studios · Cleveland Museum of Art · CC0",
+    "ratio": 0.719,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis Comfort Tiffany、Tiffany Studios",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm120869",
+    "category": "品牌",
+    "title": "金线动物纹",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|透明杯壁用浅金色描绘动物奔跑，边框用细密的藤叶}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1941.59",
+    "credit": "参考原作《Tumbler》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.8,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm127476",
+    "category": "电商",
+    "title": "切面高脚杯",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|黑白反差光下高脚水晶杯布满菱形切面，杯座闪亮}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1950.158",
+    "credit": "参考原作《Cup》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.8,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155845",
+    "category": "电商",
+    "title": "水绿气泡瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|瘦长圆筒形水绿色玻璃表面布满大小均匀的凸圆}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1991.15",
+    "credit": "参考原作《Tall Beaker with Prunts (Stangenglas)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.635,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155856",
+    "category": "电商",
+    "title": "绿叶酒杯",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|淡绿透明杯身下半部有浮雕叶片，杯脚渐变为墨绿}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/1991.16",
+    "credit": "参考原作《Goblet (Berkemeyer)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.757,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm169214",
+    "category": "电商",
+    "title": "玫瑰玻璃瓶",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|淡粉褐色瓶身呈纵向褶皱，极细颈部连接小巧喇叭口}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2011.122.a",
+    "credit": "参考原作《Mermaids and Frogs Decanter (Carafe sirènes et grenouilles)》 · René Lalique · Cleveland Museum of Art · CC0",
+    "ratio": 0.752,
+    "author": "MagicPrompt",
+    "imageAuthor": "René Lalique",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm151356",
+    "category": "人像",
+    "title": "银发侧光",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|银发老人穿深色外衣交叠双手，灰色背景仅保留颗粒}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1983.198",
+    "credit": "参考原作《Alexandre Dumas père (1802–1870)》 · Nadar · Cleveland Museum of Art · CC0",
+    "ratio": 0.746,
+    "author": "MagicPrompt",
+    "imageAuthor": "Nadar",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "mp23",
+    "category": "图表",
+    "title": "四象限地图",
+    "ratio": 0.8968609865470852,
+    "ref": false,
+    "prompt": "设计一张图表作品，主题是{{主题|任务优先级}}。二乘二圆角矩阵，四格左上分别写 Now、Plan、Share、Later，暖红和墨绿在上，深浅蓝在下。底色为{{底色|#efe7de}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "图表",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm151948",
+    "category": "摄影",
+    "title": "街角消失点",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|城市街角两排高楼夹出一道明亮天空，低机位收拢透视}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1984.24",
+    "credit": "参考原作《Rue de la Ferronnerie》 · Charles Marville · Cleveland Museum of Art · CC0",
+    "ratio": 0.968,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Marville",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155859",
+    "category": "摄影",
+    "title": "驮队停留",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|远山下几匹白马排成横向队列，深色屋顶压住背景}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1991.162",
+    "credit": "参考原作《Untitled (Farm Animals)》 · Adolphe Braun · Cleveland Museum of Art · CC0",
+    "ratio": 1.486,
+    "author": "MagicPrompt",
+    "imageAuthor": "Adolphe Braun",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm156101",
+    "category": "空间",
+    "title": "河畔教堂",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|沿水岸望向纵深，哥特教堂整面侧墙依次排布尖窗}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1991.35",
+    "credit": "参考原作《Notre-Dame, Paris》 · Édouard Baldus · Cleveland Museum of Art · CC0",
+    "ratio": 1.506,
+    "author": "MagicPrompt",
+    "imageAuthor": "Édouard Baldus",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155006",
+    "category": "空间",
+    "title": "双塔远景",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|双塔立面从密集低矮屋顶之后升起，天空留作大块浅色}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1989.56",
+    "credit": "参考原作《Notre Dame de Paris》 · Charles Soulier · Cleveland Museum of Art · CC0",
+    "ratio": 0.788,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Soulier",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm154075",
+    "category": "摄影",
+    "title": "暮云穹顶",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|一座穹顶建筑压在地平线正中，天空占四分之三，积云背光}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1988.191",
+    "credit": "参考原作《Sky Study, Paris》 · Charles Marville · Cleveland Museum of Art · CC0",
+    "ratio": 1.397,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Marville",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm360442",
+    "category": "摄影",
+    "title": "水边石阶",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|暖灰石阶顺着河岸折向远处，右侧细塔作为垂直锚点}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2019.185",
+    "credit": "参考原作《India. Benares. Aurangzeb's Mosque, after a photo by Dr. Kurt Boeck》 · Photoglob Co. · Cleveland Museum of Art · CC0",
+    "ratio": 1.178,
+    "author": "MagicPrompt",
+    "imageAuthor": "Photoglob Co.",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm156525",
+    "category": "摄影",
+    "title": "巨石遗迹",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|平视残缺石柱群，左侧巨石压入画框，远处游人缩成剪影}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1992.236",
+    "credit": "参考原作《Fallen Statue at the Ramesseum, Thebes》 · Francis Frith、William Mackenzie · Cleveland Museum of Art · CC0",
+    "ratio": 1.256,
+    "author": "MagicPrompt",
+    "imageAuthor": "Francis Frith、William Mackenzie",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152349",
+    "category": "人像",
+    "title": "阴影中的脸",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|黑衣男子几乎融入暗墙，只让颧骨和手背反射微光}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1985.203",
+    "credit": "参考原作《Untitled》 · Robert Demachy · Cleveland Museum of Art · CC0",
+    "ratio": 0.792,
+    "author": "MagicPrompt",
+    "imageAuthor": "Robert Demachy",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp24",
+    "category": "UI",
+    "title": "天气首页",
+    "ratio": 0.7142857142857143,
+    "ref": false,
+    "prompt": "设计一张UI作品，主题是{{主题|大阪逐小时天气}}。移动端浅蓝背景，大号 26° 叠在黄色太阳前方，底部米白圆角卡片等分四列，每列从上到下展示小时、太阳、温度。底色为{{底色|#c6dcfc}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "UI",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm157339",
+    "category": "摄影",
+    "title": "石雕花园",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|白色卧姿石雕在漆黑树荫前延伸，正午光照出石材的孔隙}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1994.201",
+    "credit": "参考原作《The Tiber, Tuileries Garden, Paris》 · Charles Nègre · Cleveland Museum of Art · CC0",
+    "ratio": 1.274,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Nègre",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm157680",
+    "category": "社媒",
+    "title": "八格动作",
+    "ref": false,
+    "prompt": "制作复古档案风格的社交媒体封面，采用统一的图版基线。{{画面|同一人物在固定机位前完成八个连续坐姿，分两排四列印在旧相纸上}}。保持人物比例、服饰与布光连贯，图块之间细窄留白，不添加无关界面元素。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合生活记录和视觉日记，检查系列画面的一致性。",
+    "source": "https://clevelandart.org/art/1995.179",
+    "credit": "参考原作《Monsieur Merlen》 · André Adolphe-Eugène Disdéri · Cleveland Museum of Art · CC0",
+    "ratio": 1.161,
+    "author": "MagicPrompt",
+    "imageAuthor": "André Adolphe-Eugène Disdéri",
+    "license": "CC0-1.0",
+    "tags": [
+      "社媒",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm159470",
+    "category": "人像",
+    "title": "侧立长袍",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|白色长袍人物以侧面站在棕色幕布前，衣摆保留刺绣细节}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1996.245",
+    "credit": "参考原作《Sarah Bernhardt in \"Zaire\" by Voltaire》 · Étienne Carjat · Cleveland Museum of Art · CC0",
+    "ratio": 0.785,
+    "author": "MagicPrompt",
+    "imageAuthor": "Étienne Carjat",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm152859",
+    "category": "摄影",
+    "title": "冰川断面",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|雪峰右侧切入黑岩，冰川裂隙沿画面中线向下延伸}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1985.94",
+    "credit": "参考原作《Mount Maudit, Savoy》 · Auguste-Rosalie Bisson、Louis-Auguste Bisson · Cleveland Museum of Art · CC0",
+    "ratio": 1.692,
+    "author": "MagicPrompt",
+    "imageAuthor": "Auguste-Rosalie Bisson、Louis-Auguste Bisson",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160778",
+    "category": "人像",
+    "title": "传统头饰",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|正面半身像佩戴高耸织物头饰，双手在胸前相扣}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1999.109",
+    "credit": "参考原作《Woman in Lorraine Dress》 · Adolphe Braun · Cleveland Museum of Art · CC0",
+    "ratio": 0.718,
+    "author": "MagicPrompt",
+    "imageAuthor": "Adolphe Braun",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm163453",
+    "category": "空间",
+    "title": "石巷拱门",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|白墙受强光照亮，狭窄小巷尽头留一扇完全漆黑的拱门}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2004.32",
+    "credit": "参考原作《Behind the Troglodyte Farm》 · Henri Le Secq · Cleveland Museum of Art · CC0",
+    "ratio": 0.751,
+    "author": "MagicPrompt",
+    "imageAuthor": "Henri Le Secq",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152229",
+    "category": "摄影",
+    "title": "巷尾高塔",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|两道深色建筑夹住狭长天光，远端高塔底下有一名路人}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1985.115",
+    "credit": "参考原作《Rue de la Montagne-Sainte-Geneviève》 · Eugène Atget · Cleveland Museum of Art · CC0",
+    "ratio": 0.783,
+    "author": "MagicPrompt",
+    "imageAuthor": "Eugène Atget",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155857",
+    "category": "空间",
+    "title": "古典立面",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|正对石砌古典宫殿，柱列与雕花山墙沿中轴严格对称}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1991.160",
+    "credit": "参考原作《Pavilion Richelieu, Louvre, Paris》 · Édouard Baldus · Cleveland Museum of Art · CC0",
+    "ratio": 0.77,
+    "author": "MagicPrompt",
+    "imageAuthor": "Édouard Baldus",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp25",
+    "category": "UI",
+    "title": "专注计时",
+    "ratio": 0.7017543859649122,
+    "ref": false,
+    "prompt": "设计一张UI作品，主题是{{主题|暗色专注计时器}}。中心绿色圆形轨道内显示 24:00，下方高对比黄色胶囊按钮写 Start，标题 Focus 左对齐。底色为{{底色|#17293c}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "UI",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm159467",
+    "category": "空间",
+    "title": "水面残拱",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|两道残缺石拱在水中留下倒影，透过中间拱洞看见远山}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1996.242",
+    "credit": "参考原作《Pont-de-Buis, on the Doufine, France》 · Jules DuClos · Cleveland Museum of Art · CC0",
+    "ratio": 0.742,
+    "author": "MagicPrompt",
+    "imageAuthor": "Jules DuClos",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm150113",
+    "category": "空间",
+    "title": "博物馆入口",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|暖棕石材入口向右延展，三角门楣与水平窗线平行收拢}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1980.35",
+    "credit": "参考原作《Rue du Regard》 · Eugène Atget · Cleveland Museum of Art · CC0",
+    "ratio": 0.832,
+    "author": "MagicPrompt",
+    "imageAuthor": "Eugène Atget",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm159599",
+    "category": "人像",
+    "title": "马背礼服",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|一匹深色马以完整侧身站立，骑手挺直脊背，背景虚化成浅褐色}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1996.336",
+    "credit": "参考原作《Man on a Horse》 · Nadar · Cleveland Museum of Art · CC0",
+    "ratio": 1.316,
+    "author": "MagicPrompt",
+    "imageAuthor": "Nadar",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm159638",
+    "category": "摄影",
+    "title": "椭圆林景",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|以椭圆相纸框住一片冬日树林，树下人群与落叶混在一起}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1996.352",
+    "credit": "参考原作《Village Scene (Southern France)》 · André Adolphe-Eugène Disdéri · Cleveland Museum of Art · CC0",
+    "ratio": 0.816,
+    "author": "MagicPrompt",
+    "imageAuthor": "André Adolphe-Eugène Disdéri",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160440",
+    "category": "人像",
+    "title": "背篓与长裙",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|背篓旁倚坐的人物居中，裙摆沿地面散开，背景留黑}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1998.273",
+    "credit": "参考原作《Young Girl Seated on Straw, Leaning on a Basket》 · Edmond Bacot · Cleveland Museum of Art · CC0",
+    "ratio": 0.794,
+    "author": "MagicPrompt",
+    "imageAuthor": "Edmond Bacot",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm161035",
+    "category": "摄影",
+    "title": "负重者",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|背负巨大行囊的农人压在暗色树影中，天空微亮，四角形成明显暗角}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1999.27",
+    "credit": "参考原作《Female Peasant Carrying a Basket and Hay》 · Auguste Giraudon · Cleveland Museum of Art · CC0",
+    "ratio": 0.641,
+    "author": "MagicPrompt",
+    "imageAuthor": "Auguste Giraudon",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm161864",
+    "category": "人像",
+    "title": "椭圆绅士像",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|西装男子坐在椅子上，手臂搭住椅背，浅棕椭圆边框}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/2001.151",
+    "credit": "参考原作《Portrait of Giacomo Meyerbeer (1791–1864)》 · Adrien Tournachon · Cleveland Museum of Art · CC0",
+    "ratio": 0.73,
+    "author": "MagicPrompt",
+    "imageAuthor": "Adrien Tournachon",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm161865",
+    "category": "摄影",
+    "title": "石壁浮雕",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|镜头垂直对准并排两块石刻，让光线贴着浮雕表面移动}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2001.152",
+    "credit": "参考原作《Hoyshaleshvara Temple Sculpture, Halebidu (Halebeedu)》 · Richard Banner Oakeley · Cleveland Museum of Art · CC0",
+    "ratio": 1.311,
+    "author": "MagicPrompt",
+    "imageAuthor": "Richard Banner Oakeley",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp26",
+    "category": "UI",
+    "title": "习惯打卡",
+    "ratio": 0.7246376811594203,
+    "ref": false,
+    "prompt": "设计一张UI作品，主题是{{主题|习惯追踪列表}}。顶部写 Today，四张奶白圆角行卡依次为喝水、阅读、拉伸、日记。右边圆点前两项为绿色，后两项空灰。底色为{{底色|#efe8db}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "UI",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm153753",
+    "category": "摄影",
+    "title": "海平线落日",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|将一轮小太阳放在画面中心偏上，银色亮斑落在水平海浪}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1987.54",
+    "credit": "参考原作《An Effect of the Sun, Normandy》 · Gustave Le Gray · Cleveland Museum of Art · CC0",
+    "ratio": 1.304,
+    "author": "MagicPrompt",
+    "imageAuthor": "Gustave Le Gray",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160952",
+    "category": "空间",
+    "title": "马与屏风",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|透过室内半透明屏风拍摄，前景马匹与骑者只呈暗色轮廓}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1999.22",
+    "credit": "参考原作《Black Horseman in Front of a Doorway》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.872,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm162312",
+    "category": "摄影",
+    "title": "沙丘驮队",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|巨大的浅色沙丘上驮队连成缓慢上升的黑线，主体靠右}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2002.45",
+    "credit": "参考原作《Sand Dunes, Carson Desert, Nevada》 · Timothy H. O'Sullivan · Cleveland Museum of Art · CC0",
+    "ratio": 1.351,
+    "author": "MagicPrompt",
+    "imageAuthor": "Timothy H. O'Sullivan",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm164966",
+    "category": "空间",
+    "title": "广场路灯",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|多头铁艺路灯立在前景，后方弧形建筑群随街道环绕}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2006.6",
+    "credit": "参考原作《Opéra (Rostral Column)》 · Charles Marville · Cleveland Museum of Art · CC0",
+    "ratio": 0.683,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Marville",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm325414",
+    "category": "社媒",
+    "title": "百人合影",
+    "ref": false,
+    "prompt": "制作复古档案风格的社交媒体封面，采用统一的图版基线。{{画面|将密集人群压缩为一幅竖向群像，面孔明暗交替，四边留浅色纸框}}。保持人物比例、服饰与布光连贯，图块之间细窄留白，不添加无关界面元素。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合生活记录和视觉日记，检查系列画面的一致性。",
+    "source": "https://clevelandart.org/art/2019.69",
+    "credit": "参考原作《Mosaique: The Imperial Court of Napoleon III》 · André Adolphe-Eugène Disdéri · Cleveland Museum of Art · CC0",
+    "ratio": 0.611,
+    "author": "MagicPrompt",
+    "imageAuthor": "André Adolphe-Eugène Disdéri",
+    "license": "CC0-1.0",
+    "tags": [
+      "社媒",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm167673",
+    "category": "摄影",
+    "title": "朦胧水城",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|暗调夜景中建筑倒映水面，岸边石柱与桥面连成剪影}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2009.350",
+    "credit": "参考原作《Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight》 · Carlo Naya · Cleveland Museum of Art · CC0",
+    "ratio": 1.271,
+    "author": "MagicPrompt",
+    "imageAuthor": "Carlo Naya",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm156505",
+    "category": "社媒",
+    "title": "动作索引",
+    "ref": false,
+    "prompt": "制作复古档案风格的社交媒体封面，采用统一的图版基线。{{画面|黑白连续摄影以三排行列呈现同一动作不同阶段，各格等宽等高}}。保持人物比例、服饰与布光连贯，图块之间细窄留白，不添加无关界面元素。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合生活记录和视觉日记，检查系列画面的一致性。",
+    "source": "https://clevelandart.org/art/1992.220",
+    "credit": "参考原作《Emptying a Bucket of Water》 · Eadweard J. Muybridge、University of Pennsylvania · Cleveland Museum of Art · CC0",
+    "ratio": 1.442,
+    "author": "MagicPrompt",
+    "imageAuthor": "Eadweard J. Muybridge、University of Pennsylvania",
+    "license": "CC0-1.0",
+    "tags": [
+      "社媒",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm157683",
+    "category": "摄影",
+    "title": "峡谷石桥",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|透过两侧浓密树叶拍一座横跨峡谷的细桥，溪流在底部发亮}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1995.180.a",
+    "credit": "参考原作《Road to Eaux-Chaudes, Pyrenees (recto)》 · Farnham Maxwell Lyte · Cleveland Museum of Art · CC0",
+    "ratio": 0.749,
+    "author": "MagicPrompt",
+    "imageAuthor": "Farnham Maxwell Lyte",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "mp27",
+    "category": "UI",
+    "title": "植物图鉴",
+    "ratio": 0.7326007326007326,
+    "ref": false,
+    "prompt": "设计一张UI作品，主题是{{主题|花园植物详情页}}。浅绿背景上单张奶油卡片，中央一朵橙色八瓣花，左下以两级文字显示 Cosmos 与 Summer / Annual。底色为{{底色|#d6e8d3}}，保持主形清晰，边缘干净利落，字距按视觉重心微调。只呈现设计本身，不加样机、边框或水印。",
+    "note": "可分别替换主题和底色，保留原有构图节奏。",
+    "credit": "设计示意 · MagicPrompt 自制",
+    "source": "https://github.com/hienao/MagicPrompt",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "UI",
+      "设计示意",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm325429",
+    "category": "空间",
+    "title": "石雕檐口",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|石墙转角的雕刻纹样横贯画面，顶部檐线微微倾斜}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2019.54",
+    "credit": "参考原作《Kirwuttee, A Temple, India》 · William Henry Pigou · Cleveland Museum of Art · CC0",
+    "ratio": 1.531,
+    "author": "MagicPrompt",
+    "imageAuthor": "William Henry Pigou",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm384221",
+    "category": "空间",
+    "title": "千层塔",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|仰拍密布雕像的高塔，塔身从左下向天空逐渐收窄}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2020.210",
+    "credit": "参考原作《West and South Sides of the Vimana Walls, Great Temple (Brihadeshvara) at Tanjore (Thanjavur)》 · Captain Linnaeus Tripe · Cleveland Museum of Art · CC0",
+    "ratio": 1.297,
+    "author": "MagicPrompt",
+    "imageAuthor": "Captain Linnaeus Tripe",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm384224",
+    "category": "摄影",
+    "title": "寺庙广场",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|雕刻繁复的高塔与低矮的庙门并置，以大片暖白天空衬托石材}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2020.212",
+    "credit": "参考原作《Entrance to the Minakshi Sundareshvara Temple, Madurai》 · Captain Linnaeus Tripe · Cleveland Museum of Art · CC0",
+    "ratio": 1.245,
+    "author": "MagicPrompt",
+    "imageAuthor": "Captain Linnaeus Tripe",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm151844",
+    "category": "空间",
+    "title": "废墟长门",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|高耸的石墙中开出深色门洞，苔藓与光斑沿门边蔓延}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1984.17",
+    "credit": "参考原作《Fountain of Notre-Dame at Saint-Brieuc, Brittany》 · Louis-Rémy Robert · Cleveland Museum of Art · CC0",
+    "ratio": 0.812,
+    "author": "MagicPrompt",
+    "imageAuthor": "Louis-Rémy Robert",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155400",
+    "category": "摄影",
+    "title": "河谷长曝",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|平缓水流绕过几块黑岩，松林与远处峭壁在白雾中交叠}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1990.133",
+    "credit": "参考原作《Valley of the Yosemite, from Rocky Ford》 · Eadweard J. Muybridge、Bradley & Rulofson · Cleveland Museum of Art · CC0",
+    "ratio": 1.239,
+    "author": "MagicPrompt",
+    "imageAuthor": "Eadweard J. Muybridge、Bradley & Rulofson",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm154252",
+    "category": "摄影",
+    "title": "林间柔焦",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|强光穿过白杨树叶，远处小径与近处草地一起柔化}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1988.64",
+    "credit": "参考原作《Pathway in the Forest of Fontainebleau》 · Gustave Le Gray · Cleveland Museum of Art · CC0",
+    "ratio": 1.385,
+    "author": "MagicPrompt",
+    "imageAuthor": "Gustave Le Gray",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm160073",
+    "category": "人像",
+    "title": "宽檐斗笠",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|巨大的浅色斗笠遮住面部，长袍从肩头垂至地面}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1997.45",
+    "credit": "参考原作《Algerian Woman》 · Gustave de Beaucorps · Cleveland Museum of Art · CC0",
+    "ratio": 0.723,
+    "author": "MagicPrompt",
+    "imageAuthor": "Gustave de Beaucorps",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm168598",
+    "category": "摄影",
+    "title": "旧城转角",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|两排多层立面在街口交会，近处石板路占下方五分之一}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2010.320",
+    "credit": "参考原作《Rue Jean-de-Beauvais. Vue prise de la rue des Écoles vers la boulevard Saint-Germain, en travaux》 · Charles Marville · Cleveland Museum of Art · CC0",
+    "ratio": 0.792,
+    "author": "MagicPrompt",
+    "imageAuthor": "Charles Marville",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm299529",
+    "category": "社媒",
+    "title": "双联肖像",
+    "ref": false,
+    "prompt": "制作复古档案风格的社交媒体封面，采用统一的图版基线。{{画面|两张椭圆形人物照片并排嵌入金属细框，视线朝向中间}}。保持人物比例、服饰与布光连贯，图块之间细窄留白，不添加无关界面元素。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合生活记录和视觉日记，检查系列画面的一致性。",
+    "source": "https://clevelandart.org/art/2017.8",
+    "credit": "参考原作《Untitled (Pair of Portraits)》 · Etienne Carjat · Cleveland Museum of Art · CC0",
+    "ratio": 1.67,
+    "author": "MagicPrompt",
+    "imageAuthor": "Etienne Carjat",
+    "license": "CC0-1.0",
+    "tags": [
+      "社媒",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm294348",
+    "category": "社媒",
+    "title": "红绒相簿",
+    "ref": false,
+    "prompt": "制作复古档案风格的社交媒体封面，采用统一的图版基线。{{画面|展开的红绒相盒内放两张椭圆小像，底部嵌一对圆形金章}}。保持人物比例、服饰与布光连贯，图块之间细窄留白，不添加无关界面元素。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合生活记录和视觉日记，检查系列画面的一致性。",
+    "source": "https://clevelandart.org/art/2017.9",
+    "credit": "参考原作《Untitled (Case with portraits of a man and woman and hair ornaments)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.043,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "社媒",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm311762",
+    "category": "空间",
+    "title": "老树与廊柱",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|大树枝桠从上方覆盖横向长廊，前景空地只留投影}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2018.38",
+    "credit": "参考原作《Buddhist Temple, Kalani》 · Scowen & Co. · Cleveland Museum of Art · CC0",
+    "ratio": 1.295,
+    "author": "MagicPrompt",
+    "imageAuthor": "Scowen & Co.",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm92759",
+    "category": "摄影",
+    "title": "平衡巨岩",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|巨大球形岩石架在小小支点上，周围人影提供尺度参照}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2019.68",
+    "credit": "参考原作《Krishna's Butter Ball, Mahabalipuram》 · Unidentified Photographer · Cleveland Museum of Art · CC0",
+    "ratio": 0.702,
+    "author": "MagicPrompt",
+    "imageAuthor": "Unidentified Photographer",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm325436",
+    "category": "社媒",
+    "title": "立体双联片",
+    "ref": false,
+    "prompt": "制作复古档案风格的社交媒体封面，采用统一的图版基线。{{画面|两张仅有细小视差的古塔照片左右并排，顶部切成圆拱}}。保持人物比例、服饰与布光连贯，图块之间细窄留白，不添加无关界面元素。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合生活记录和视觉日记，检查系列画面的一致性。",
+    "source": "https://clevelandart.org/art/2019.71",
+    "credit": "参考原作《Tamil Gateway (Gopura), Tamil Nadu》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.965,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "社媒",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm449538",
+    "category": "空间",
+    "title": "消失的檐线",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|沿街连续楼窗斜向远处，白天空在右侧切出锐角}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2021.214",
+    "credit": "参考原作《Louvre, Façade rue de Rivoli, Paris》 · Édouard Baldus · Cleveland Museum of Art · CC0",
+    "ratio": 0.752,
+    "author": "MagicPrompt",
+    "imageAuthor": "Édouard Baldus",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm439492",
+    "category": "人像",
+    "title": "披肩回望",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|女士侧转身体回首，织物披肩沿左臂斜绕至腰际}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/2021.57",
+    "credit": "参考原作《Young Alsacienne Woman》 · Adolphe Braun · Cleveland Museum of Art · CC0",
+    "ratio": 0.773,
+    "author": "MagicPrompt",
+    "imageAuthor": "Adolphe Braun",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm439503",
+    "category": "社媒",
+    "title": "三联转身",
+    "ref": false,
+    "prompt": "制作复古档案风格的社交媒体封面，采用统一的图版基线。{{画面|同一人物分别呈侧脸、半侧脸与正脸，三联图共用水平视线}}。保持人物比例、服饰与布光连贯，图块之间细窄留白，不添加无关界面元素。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合生活记录和视觉日记，检查系列画面的一致性。",
+    "source": "https://clevelandart.org/art/2021.67",
+    "credit": "参考原作《Portrait of Ernestine Nadar, the artist's wife, wearing fur stole》 · Nadar · Cleveland Museum of Art · CC0",
+    "ratio": 1.935,
+    "author": "MagicPrompt",
+    "imageAuthor": "Nadar",
+    "license": "CC0-1.0",
+    "tags": [
+      "社媒",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm452645",
+    "category": "空间",
+    "title": "拱门纪念碑",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|在空旷广场斜拍巨大石拱门，侧墙比正面暗两档}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2022.16",
+    "credit": "参考原作《Arc de Triomphe de l'Etoile, Paris》 · Édouard Baldus · Cleveland Museum of Art · CC0",
+    "ratio": 1.32,
+    "author": "MagicPrompt",
+    "imageAuthor": "Édouard Baldus",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm522618",
+    "category": "人像",
+    "title": "玻璃底片",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|低饱和深灰背景里，男士额头与衬衫领成为两处高光}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/2022.350",
+    "credit": "参考原作《Portrait of Baudelaire》 · Nadar · Cleveland Museum of Art · CC0",
+    "ratio": 0.728,
+    "author": "MagicPrompt",
+    "imageAuthor": "Nadar",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm452662",
+    "category": "摄影",
+    "title": "崖上云海",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|左侧平顶崖壁向右伸出，山谷被雾完全填满}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2022.36",
+    "credit": "参考原作《Vue prise du Couvent des Dominicains, Chalais (Isère), France》 · Félix Thiollier · Cleveland Museum of Art · CC0",
+    "ratio": 1.288,
+    "author": "MagicPrompt",
+    "imageAuthor": "Félix Thiollier",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm156284",
+    "category": "空间",
+    "title": "修道院遗址",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|残破钟塔高出断墙，空洞的尖拱窗透出白色天空}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1992.120",
+    "credit": "参考原作《Church at Auvers》 · Édouard Baldus · Cleveland Museum of Art · CC0",
+    "ratio": 1.318,
+    "author": "MagicPrompt",
+    "imageAuthor": "Édouard Baldus",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm164940",
+    "category": "摄影",
+    "title": "冬树倒影",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|光秃树干在河水中延伸，横向堤岸把画面近似平分}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2006.4",
+    "credit": "参考原作《Winter Trees Reflected in a Pond》 · William Henry Fox Talbot · Cleveland Museum of Art · CC0",
+    "ratio": 1.159,
+    "author": "MagicPrompt",
+    "imageAuthor": "William Henry Fox Talbot",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm155585",
+    "category": "摄影",
+    "title": "山间索桥",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|一道极细悬索桥斜跨碎石山谷，桥上行人处于正中}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1990.33",
+    "credit": "参考原作《The Miners' Bridge, on the Llugwy, North Wales》 · Roger Fenton · Cleveland Museum of Art · CC0",
+    "ratio": 1.174,
+    "author": "MagicPrompt",
+    "imageAuthor": "Roger Fenton",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm156527",
+    "category": "摄影",
+    "title": "黑岩峭壁",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|黑白岩壁上裂纹纵横交织，坡底一行矮树形成参照}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1992.238",
+    "credit": "参考原作《East Humboldt Mountains, Utah》 · Timothy H. O'Sullivan · Cleveland Museum of Art · CC0",
+    "ratio": 1.059,
+    "author": "MagicPrompt",
+    "imageAuthor": "Timothy H. O'Sullivan",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm156532",
+    "category": "摄影",
+    "title": "河湾逆光",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|暗色河岸包围宽大的亮色水面，近处几枝灌木遮住反光}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/1992.242",
+    "credit": "参考原作《Hell's Half Acre, Prismatic Springs》 · Frank Jay Haynes · Cleveland Museum of Art · CC0",
+    "ratio": 1.225,
+    "author": "MagicPrompt",
+    "imageAuthor": "Frank Jay Haynes",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm384220",
+    "category": "空间",
+    "title": "对称长街",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|石砌建筑沿两侧向中央收拢，把天空裁成倒三角}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2020.209",
+    "credit": "参考原作《Perumal Temple Vimana from Corner of Court, Madurai》 · Captain Linnaeus Tripe · Cleveland Museum of Art · CC0",
+    "ratio": 0.796,
+    "author": "MagicPrompt",
+    "imageAuthor": "Captain Linnaeus Tripe",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm384299",
+    "category": "空间",
+    "title": "古寺内墙",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|从粗大石柱背后看中庭，墙面龛位有深浅不一的投影}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/2020.213",
+    "credit": "参考原作《South Façade of the Quadrangle of the Nayak Darbar Hall, Thanjavur》 · Captain Linnaeus Tripe · Cleveland Museum of Art · CC0",
+    "ratio": 1.24,
+    "author": "MagicPrompt",
+    "imageAuthor": "Captain Linnaeus Tripe",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm450267",
+    "category": "摄影",
+    "title": "沿河古城",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|水岸建筑堆叠成低矮天际线，右侧水面留白}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2022.10",
+    "credit": "参考原作《The Taj Mahal》 · Dr. John Murray · Cleveland Museum of Art · CC0",
+    "ratio": 1.154,
+    "author": "MagicPrompt",
+    "imageAuthor": "Dr. John Murray",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm711647",
+    "category": "摄影",
+    "title": "湖心楼阁",
+    "ref": false,
+    "prompt": "制作一幅早期胶片摄影风格的收藏级印相，控制透视变形。{{画面|湖中一座重檐楼阁和右侧树冠形成暗影，倒影几乎完全对称}}。保持暗部灰阶和细微胶片颗粒，避免锐化光晕和现代设备入镜。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "用单一光源与胶片颗粒模拟旧相纸的层次。",
+    "source": "https://clevelandart.org/art/2026.61",
+    "credit": "参考原作《The Island Pagoda》 · John Thomson、Autotype Fine Art Company · Cleveland Museum of Art · CC0",
+    "ratio": 1.301,
+    "author": "MagicPrompt",
+    "imageAuthor": "John Thomson、Autotype Fine Art Company",
+    "license": "CC0-1.0",
+    "tags": [
+      "摄影",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111690",
+    "category": "人像",
+    "title": "墨发与红线",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|以平涂勾勒侧脸女子，黑色高髻插入几支细发簪，衣领只描红线}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1930.219",
+    "credit": "参考原作《Takigawa of the Ōgiya from the series A Selection of Eastern Beauties》 · Kitagawa Utamaro · Cleveland Museum of Art · CC0",
+    "ratio": 0.69,
+    "author": "MagicPrompt",
+    "imageAuthor": "Kitagawa Utamaro",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm148393",
+    "category": "插画",
+    "title": "月下散步",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|圆月从枯树旁露出，两位长袍行者背对观者沿坡而上}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1975.98.c",
+    "credit": "参考原作《Catching Fireflies Beneath a Willow Tree (left)》 · Kitagawa Utamaro · Cleveland Museum of Art · CC0",
+    "ratio": 0.669,
+    "author": "MagicPrompt",
+    "imageAuthor": "Kitagawa Utamaro",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152484",
+    "category": "空间",
+    "title": "屏风内外",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|移门将两间和室分开，斜向榻榻米边线引向红衣人物}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1985.307",
+    "credit": "参考原作《Righteousness, from The Five Virtues》 · Suzuki Harunobu · Cleveland Museum of Art · CC0",
+    "ratio": 0.77,
+    "author": "MagicPrompt",
+    "imageAuthor": "Suzuki Harunobu",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm150168",
+    "category": "插画",
+    "title": "夜行人",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|深蓝夜幕下一位穿红衣的行者弯腰奔走，脚下几道浅灰足迹}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1980.84",
+    "credit": "参考原作《Arashi Rikan II as Danshichi Kurōbei in \"Mirror of Naniwa: The Summer Festival\"》 · Shunbaisai Hokuei · Cleveland Museum of Art · CC0",
+    "ratio": 0.693,
+    "author": "MagicPrompt",
+    "imageAuthor": "Shunbaisai Hokuei",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152505",
+    "category": "空间",
+    "title": "月光长廊",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|俯视剖开的长廊，圆月挂在海面上方，几扇屏风隔开人群}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1985.326",
+    "credit": "参考原作《Poem by Emperor Sanjo, from the series One Hundred Poems by One Hundred Poets Explained by an Old Nurse》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 1.468,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152490",
+    "category": "插画",
+    "title": "雨中泊岸",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|密集垂直雨线压住远山，岸边数艘蓝色小船彼此平行}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.312",
+    "credit": "参考原作《Night Rain at Karasaki, from Eight Views of Ōmi》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.485,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152506",
+    "category": "插画",
+    "title": "雪夜行路",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|覆雪树枝弯向右下角，几名披蓑衣的旅人躬身穿过}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.327",
+    "credit": "参考原作《Poem by Minamoto no Muneyuki from the series One Hundred Poems by One Hundred Poets Explained by the Nurse》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 1.438,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152502",
+    "category": "插画",
+    "title": "双树远眺",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|两根粗树干将山坡分成三段，旅人从浅黄土坡经过}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.323",
+    "credit": "参考原作《Nissaka: The Night-Weeping Stone at Sayo no Nakayama, from the series The Fifty-Three Stations of the Tōkaidō》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.544,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm156858",
+    "category": "插画",
+    "title": "弯月码头",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|前景柱子压在左边框，右下船桨伸入青绿色月夜水面}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1992.73",
+    "credit": "参考原作《Tsukudajima from  Eitai Bridge, from the series One Hundred Views of Famous Places in Edo》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.68,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm103999",
+    "category": "插画",
+    "title": "手作工坊",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|俯视人偶制作的室内场景，几人沿着斜向的工作台站立，远处只用淡墨色}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1922.175",
+    "credit": "参考原作《Court Ladies Making Dolls》 · Kubo Shunman · Cleveland Museum of Art · CC0",
+    "ratio": 0.902,
+    "author": "MagicPrompt",
+    "imageAuthor": "Kubo Shunman",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm106963",
+    "category": "壁纸",
+    "title": "青蓝水道",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|宽阔青绿河道向远方横展，细小船只散落两岸}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1924.967.a",
+    "credit": "参考原作《Full Moon on Kanazawa, Musashi》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.699,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm106965",
+    "category": "壁纸",
+    "title": "岛屿留白",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|深蓝天空渐变为淡黄，远处几座小岛如墨点散在浅青色海面}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1924.967.c",
+    "credit": "参考原作《Full Moon on Kanazawa, Musashi》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.697,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm120225",
+    "category": "壁纸",
+    "title": "午夜骤雨",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|近黑的深蓝天空落下细雨，河岸转角以冷绿勾边}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1940.986",
+    "credit": "参考原作《Fireworks at Ryōgoku, from the series One Hundred Views of Famous Places in Edo》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.66,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152481",
+    "category": "空间",
+    "title": "竹帘茶席",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|右侧门帘后站着一位长袍人物，茶具与花瓶沿地面排开}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1985.304",
+    "credit": "参考原作《Young Woman Looking at a Pot of Pinks》 · Suzuki Harunobu · Cleveland Museum of Art · CC0",
+    "ratio": 0.712,
+    "author": "MagicPrompt",
+    "imageAuthor": "Suzuki Harunobu",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm95401",
+    "category": "空间",
+    "title": "剧院满席",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|俯视满座剧场，中央高台支柱与上层看台形成方形框架}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1916.1154",
+    "credit": "参考原作《Perspective View of the Interior of the Nakamura Theater with Ichikawa Ebizo II as Yanone Goro》 · Okumura Masanobu · Cleveland Museum of Art · CC0",
+    "ratio": 1.597,
+    "author": "MagicPrompt",
+    "imageAuthor": "Okumura Masanobu",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111650",
+    "category": "壁纸",
+    "title": "海上小舟",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|大片细线描绘海面纹理，一只小船落在右下，天际染一层淡粉}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1930.183.c",
+    "credit": "参考原作《The Whirlpools of Awa》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.672,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm123249",
+    "category": "插画",
+    "title": "盆中牡丹",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|浅色纸面右下摆一盆红白牡丹，左上留出大片空白}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1943.5",
+    "credit": "参考原作《Basket of Peonies》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 1.335,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm126087",
+    "category": "插画",
+    "title": "岸边斜木",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|河岸一株大树斜穿天际，远山和近水用两种不同蓝色}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1948.307",
+    "credit": "参考原作《Yokkaichi: View of the Mie River, from the series The Fifty-Three Stations of the Tōkaidō》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.498,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111651",
+    "category": "插画",
+    "title": "雪国屋顶",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|层层雪坡间只露出屋顶和深色树梢，近处行人留下斜线脚印}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1930.186",
+    "credit": "参考原作《Seki, from the series The Fifty-Three Stations of the Tōkaidō》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.495,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111648",
+    "category": "壁纸",
+    "title": "淡蓝海湾",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|水面铺满细小波纹，一面窄帆与远岸群山垂直相交}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1930.183.a",
+    "credit": "参考原作《The Whirlpools of Awa》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.689,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111688",
+    "category": "人像",
+    "title": "双姝剪影",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|两个高髻侧面一前一后重叠，衣襟用浅黄与灰紫色区分}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1930.217",
+    "credit": "参考原作《The Courtesans Kasugano and Utahama of Tamaya, from Courtesans of the Pleasure Quarters in Double Mirrors》 · Kitagawa Utamaro · Cleveland Museum of Art · CC0",
+    "ratio": 0.673,
+    "author": "MagicPrompt",
+    "imageAuthor": "Kitagawa Utamaro",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm136225",
+    "category": "人像",
+    "title": "渔者背影",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|黑色长衣渔人立在水边，深黑雕版线条与米色纸面强烈对照}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1960.122",
+    "credit": "参考原作《Fisherman》 · Yamamoto Kanae · Cleveland Museum of Art · CC0",
+    "ratio": 0.688,
+    "author": "MagicPrompt",
+    "imageAuthor": "Yamamoto Kanae",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm152495",
+    "category": "插画",
+    "title": "山村大雪",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|木屋覆上厚厚白雪，屋顶斜坡指向右侧深色山谷}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.317",
+    "credit": "参考原作《Evening Snow at Kambara (number sixteen of the series Fifty-three Stations of the Tokaido)》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.5,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152489",
+    "category": "插画",
+    "title": "雾中高木",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|巨大的深色树干垂直切过画面，三位穿红衣的小人从树下经过}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.311",
+    "credit": "参考原作《Hotohoto Festival at Izumo Grand Shrine, from the series Views of Famous Places in the Sixty-odd Provinces》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.681,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152493",
+    "category": "插画",
+    "title": "风松海岸",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|长松枝从右侧探向海面，沙滩上一队行人向左移动}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.315",
+    "credit": "参考原作《Gathering Shellfish at Low Tide at Susaki, from Famous Places in Edo》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.52,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111656",
+    "category": "插画",
+    "title": "山间白浪",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|青绿山岩从水边叠起，一道白色激流斜切中央}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1930.190",
+    "credit": "参考原作《Poem by Kakinomoto no Hitomaro, from One Hundred Poems by One Hundred Poets Explained by an Old Nurse》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 1.459,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm106968",
+    "category": "壁纸",
+    "title": "雪树清晨",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|挂满白雪的树枝垂入蓝天，枝头缝隙露出青色河水}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1924.971",
+    "credit": "参考原作《Meguro Drum Bridge and Sunset Hill, from One Hundred Views of Famous Places in Edo》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.652,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111679",
+    "category": "人像",
+    "title": "橙袍背影",
+    "ref": false,
+    "prompt": "创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|人物背对观者只微微侧脸，浅橙外衣覆盖深色下摆}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1930.209",
+    "credit": "参考原作《Tanikaze Kajinosuke》 · Katsukawa Shunshō · Cleveland Museum of Art · CC0",
+    "ratio": 0.489,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsukawa Shunshō",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm95413",
+    "category": "插画",
+    "title": "田边暮色",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|浅棕农舍沿田埂铺开，三株高树在橙色晚霞前挺立}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1916.1164",
+    "credit": "参考原作《Poem by Emperor Tenchi, from the series One Hundred Poems by One Hundred Poets Explained by the Nurse》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 1.498,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111646",
+    "category": "壁纸",
+    "title": "深涧积雪",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|两道白色山壁从高处向下夹紧，一股深蓝溪水流到画面底部}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1930.180.c",
+    "credit": "参考原作《Mountain and River on the Kiso Road》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.694,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152501",
+    "category": "空间",
+    "title": "店铺横断面",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|正面展示木构店铺门脸，暖黄挑檐下悬一幅素白布帘}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1985.322",
+    "credit": "参考原作《Shimosuwa, from Sixty-Nine Stations of the Kisokaidō》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.456,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm95392",
+    "category": "插画",
+    "title": "峡谷行舟",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|前景木舟从左下滑入浅蓝水面，远处石壁在雾中分层}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1916.1145",
+    "credit": "参考原作《The Rush Gatherer, from the series A True Mirror of Chinese and Japanese Poetry》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 0.453,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm97315",
+    "category": "插画",
+    "title": "芦岸轻舟",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|朱红色船只停在浅绿水岸，几丛芦苇从前景伸入}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1916.944",
+    "credit": "参考原作《Abalone Divers off the Coast of Ise, from an Untitled Landscape Series》 · Utagawa Kunisada、Yamaguchiya Tobei · Cleveland Museum of Art · CC0",
+    "ratio": 1.475,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Kunisada、Yamaguchiya Tobei",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152496",
+    "category": "壁纸",
+    "title": "雨桥行人",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|斜桥横跨画面下半部，行人弓腰躲雨，背景只留灰绿色山影}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1985.318",
+    "credit": "参考原作《Sudden Shower over Shin-Ōhashi Bridge and Atake, from the series One Hundred Famous Views of Edo》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 0.664,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152504",
+    "category": "插画",
+    "title": "雪顶远峰",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|近处青绿色山丘向两边分开，金色雪峰正好位于缺口}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.325",
+    "credit": "参考原作《Thirty-Six Views of Mt. Fuji:  The Surface of Lake Misaka in Kai Province》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 1.37,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm118800",
+    "category": "壁纸",
+    "title": "赤峰晨曦",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|一座红色火山占画面右侧，深色山坡上几道白雪向下分叉}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1940.1002",
+    "credit": "参考原作《Rain Below the Mountain (from the series Thirty-six Views of Mt. Fuji)》 · Katsushika Hokusai · Cleveland Museum of Art · CC0",
+    "ratio": 1.481,
+    "author": "MagicPrompt",
+    "imageAuthor": "Katsushika Hokusai",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm152515",
+    "category": "插画",
+    "title": "木筏入江",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|竖起长杆的木筏沿宽河向前延伸，两岸松林在远处会合}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1985.335",
+    "credit": "参考原作《Ōmori, from the series Famous Places in the Eastern Capital》 · Utagawa Kuniyoshi · Cleveland Museum of Art · CC0",
+    "ratio": 1.411,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Kuniyoshi",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111672",
+    "category": "插画",
+    "title": "巨月之夜",
+    "ref": false,
+    "prompt": "为一本小开本画册绘制跨页插图，先确定三块主要明暗关系。{{画面|巨大浅黄圆月低悬在蓝色夜幕，赏月人群集中在下方}}。用笔触方向引导视线穿过前景和中景，远端边缘松散，避免塑料般光泽。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合画册和故事场景，调整景深可改变叙事重点。",
+    "source": "https://clevelandart.org/art/1930.202",
+    "credit": "参考原作《New Yoshiwara (Shin Yoshiwara), from the series Famous Places in the Eastern Capital》 · Utagawa Kuniyoshi · Cleveland Museum of Art · CC0",
+    "ratio": 1.495,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Kuniyoshi",
+    "license": "CC0-1.0",
+    "tags": [
+      "插画",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm120222",
+    "category": "壁纸",
+    "title": "雪林静寂",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|暗灰天幕铺满白色雪点，几株细树顺着雪坡向左弯曲}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1940.983",
+    "credit": "参考原作《Evening Snow at Asuka Hill, from the series Eight Views of the Environs of Edo》 · Utagawa Hiroshige · Cleveland Museum of Art · CC0",
+    "ratio": 1.546,
+    "author": "MagicPrompt",
+    "imageAuthor": "Utagawa Hiroshige",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm148753",
+    "category": "人像",
+    "title": "花树旁的少女",
+    "ref": true,
+    "prompt": "以我上传的参考图为基准，锁定主体的辨识特征和比例，只改变场景与表现技法。创作一幅有叙事感的复古人像，视线与肩线错开。{{画面|浅绿上衣的人物坐在右侧，绚丽的蓝紫色花朵自左上如烟雾垂下}}。优先塑造面部转折和衣料质感，保留微妙的不对称，不做磨皮。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "面部、手部和衣褶决定人物的情绪。",
+    "source": "https://clevelandart.org/art/1926.1976",
+    "credit": "参考原作《Violette Heymann》 · Odilon Redon · Cleveland Museum of Art · CC0",
+    "ratio": 1.277,
+    "author": "MagicPrompt",
+    "imageAuthor": "Odilon Redon",
+    "license": "CC0-1.0",
+    "tags": [
+      "人像",
+      "馆藏",
+      "需参考图"
+    ]
+  },
+  {
+    "id": "cm173965",
+    "category": "空间",
+    "title": "郊外白屋",
+    "ref": false,
+    "prompt": "绘制强调纵深的建筑空间研究图，先明确地平线与消失点。{{画面|一列尖顶白屋横排在绿色草坪之后，中央细杆向上切开天空}}。墙体接缝与投影方向一致，近处交代材质，远处减少细节，垂直线不要倾倒。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合建筑氛围研究，重点检查比例与透视。",
+    "source": "https://clevelandart.org/art/1930.851",
+    "credit": "参考原作《Lighthouse Village (also known as Cape Elizabeth)》 · Edward Hopper · Cleveland Museum of Art · CC0",
+    "ratio": 1.546,
+    "author": "MagicPrompt",
+    "imageAuthor": "Edward Hopper",
+    "license": "CC0-1.0",
+    "tags": [
+      "空间",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm119675",
+    "category": "品牌",
+    "title": "几何织标",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|棕红织物上以奶黄粗线勾勒一个人形符号，左右加入深绿色折线}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1940.514",
+    "credit": "参考原作《Tunic》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.873,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm124740",
+    "category": "品牌",
+    "title": "红黑流苏",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|红黑棋格边框下垂一排黑色流苏，保留经纬线毛边}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1946.227",
+    "credit": "参考原作《Tunic》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.811,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm128944",
+    "category": "品牌",
+    "title": "金枝织纹",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|酒红底上两支金色植物左右对称，花枝沿中轴向上攀升}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1951.535",
+    "credit": "参考原作《Palmettes and Birds from a Tunic or Curtain》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.499,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm703448",
+    "category": "壁纸",
+    "title": "米色条纹",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|米色细布上均匀排开点状花纹，两侧各有一条蓝灰细线}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/2025.271",
+    "credit": "参考原作《Wrapper (Lamba Akotifahana)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.623,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm703450",
+    "category": "壁纸",
+    "title": "暗彩条带",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|深青、灰紫、酒红的竖向条带交替出现，细线织入单色小花}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/2025.272",
+    "credit": "参考原作《Wrapper (Lamba Akotifahana)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.706,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm124964",
+    "category": "品牌",
+    "title": "圆形织章",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|深紫褐色圆章里同心排列多圈小菱形，外圈加一圈点状锁边}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|沉静克制}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1946.412",
+    "credit": "参考原作《Roundel from a Curtain》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.989,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm150738",
+    "category": "壁纸",
+    "title": "朱砂格纹",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|暖橙与朱红色格纹中穿过深灰直线，中间保留双条分隔}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1982.16",
+    "credit": "参考原作《Silk curtain from the Alhambra palace》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.637,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm117129",
+    "category": "壁纸",
+    "title": "蓝地繁花",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|深蓝底上花叶以左右镜像铺满，淡绿枝叶连接珊瑚色小花}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1937.696",
+    "credit": "参考原作《Strawberry Thief》 · William Morris · Cleveland Museum of Art · CC0",
+    "ratio": 1.121,
+    "author": "MagicPrompt",
+    "imageAuthor": "William Morris",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm124741",
+    "category": "品牌",
+    "title": "折带标志",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|窄红织带折成连续三个尖角的轮廓，浅灰底只留柔和投影}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1946.228",
+    "credit": "参考原作《Turban Band (Llauto)》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.734,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm164428",
+    "category": "壁纸",
+    "title": "古金竖纹",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|黑褐底布上细长金花与红色竖纹轮流出现，保留手织起伏}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/2005.53",
+    "credit": "参考原作《Tunic Fragments with Bird-Headed Creature》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.2,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm119690",
+    "category": "壁纸",
+    "title": "暗棕小花",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|细小金红花束以错位网格排列在深棕底布上}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1940.528",
+    "credit": "参考原作《Fragment of Embroidered Cloth》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.33,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm126046",
+    "category": "品牌",
+    "title": "骑士圆章",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|红底圆形织章里一位骑手跨坐白马，黑色外圈嵌金色小方点}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|柔和的漫射光}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1948.27",
+    "credit": "参考原作《Curtain Fragment with Galloping Horse》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 0.74,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm111339",
+    "category": "品牌",
+    "title": "游鱼织样",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|深褐色鱼群在亚麻底布上首尾相随，隔行错开半条鱼的长度}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|清晰明快}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1929.845",
+    "credit": "参考原作《Fragment》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.1,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm171606",
+    "category": "电商",
+    "title": "尖顶织物盒",
+    "ref": false,
+    "prompt": "拍摄单件器物的精品图录，使用中长焦静物镜头和柔光箱。{{画面|小型织物盒形似尖顶帐篷，金线装饰四面，侧边伸出两根系绳}}。保留完整轮廓与自然接触阴影，控制镜面高光不过曝，避免悬浮、额外配件或商标。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合商品主图。建议用同类产品作为参考并保留真实结构。",
+    "source": "https://clevelandart.org/art/2014.388",
+    "credit": "参考原作《Royal Round Tent Made for Muhammad Shah》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.301,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "电商",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm99630",
+    "category": "品牌",
+    "title": "方巾纹章",
+    "ref": false,
+    "prompt": "为独立工作室设计一款手工艺视觉识别图案，把主体概括为清晰轮廓。{{画面|暗红正方形方巾中央放一块圆形花章，四角以花藤连成内框}}。控制主辅色面积，保留少量手工偏差，确保小尺寸仍能辨识，不借用已有商标。整体氛围为{{氛围|温暖而怀旧}}。不添加文字、签名或水印。",
+    "note": "适合探索包装纹样和品牌图形，落地前请自行查重。",
+    "source": "https://clevelandart.org/art/1919.21",
+    "credit": "参考原作《Ornament from a Garment》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.049,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "品牌",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm107873",
+    "category": "壁纸",
+    "title": "腰果花列",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|红褐腰果形花纹依次向同一侧弯曲，花芯点缀金色细叶}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/1925.500",
+    "credit": "参考原作《Border of a Shawl》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.257,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "cm164420",
+    "category": "壁纸",
+    "title": "银灰棋格",
+    "ref": false,
+    "prompt": "制作一张边缘可延展的艺术壁纸，让视觉重心避开时钟区。{{画面|灰绿色底布上规则排满米白小菱形，四边加细窄双线}}。减弱靠近边缘的反差，远看有大色块，近看能看见手工肌理。整体氛围为{{氛围|冷暖相间}}。不添加文字、签名或水印。",
+    "note": "适合锁屏或桌面，注意主体与图标的距离。",
+    "source": "https://clevelandart.org/art/2005.5.1",
+    "credit": "参考原作《Mantle or Hanging》 · 佚名 · Cleveland Museum of Art · CC0",
+    "ratio": 1.673,
+    "author": "MagicPrompt",
+    "imageAuthor": "佚名",
+    "license": "CC0-1.0",
+    "tags": [
+      "壁纸",
+      "馆藏",
+      "文生图"
+    ]
+  },
+  {
+    "id": "evo-adventure-character-design-sheet",
+    "category": "EvoLink",
+    "title": "苔原巡护员 · 三视图",
+    "ratio": 0.7759,
+    "ref": false,
+    "prompt": "绘制竖版游戏角色设定册，标题 {{代号|MOSS}}。暖米色绘图纸，三列等大正交视图，用浅色水平辅助线对齐正面、左侧和背面。森林巡护机器人头大腿短，圆形苔绿色防护罩，深蓝玻璃面罩上两枚薄荷色竖光点，橘黄围巾、棕色背包与短靴。底部深色工具栏放五枚圆形色样、指北针和水壶，平涂矢量，不加透视。",
+    "note": "EvoLink 主题练习 · 角色设计。本图为独立绘制的构图示意。",
+    "credit": "图文 · MagicPrompt 原创，选题参考 EvoLink 画廊",
+    "source": "https://evolink.ai/zh/gpt-image-2-prompts/adventure-character-design-sheet",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "EvoLink",
+      "角色设计",
+      "原创示意"
+    ]
+  },
+  {
+    "id": "evo-japanese-team-analysis-infographic",
+    "category": "EvoLink",
+    "title": "团队能力雷达卡",
+    "ratio": 0.7759,
+    "ref": false,
+    "prompt": "制作 {{用途|创意工作室的成员介绍}} 信息图。浅雾蓝底，左上醒目深蓝 Team map，白色卡片两行两列。每人一个极简圆形头像和大写短名字，下方用实心五边雷达图展示不同长项，逐卡珊瑚橙、紫、青绿和玫红，保留淡灰网格和深色顶点。统一边距和圆角，用明快的日式手册排版。",
+    "note": "EvoLink 主题练习 · 团队信息图。本图为独立绘制的构图示意。",
+    "credit": "图文 · MagicPrompt 原创，选题参考 EvoLink 画廊",
+    "source": "https://evolink.ai/zh/gpt-image-2-prompts/japanese-team-analysis-infographic",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "EvoLink",
+      "团队信息图",
+      "原创示意"
+    ]
+  },
+  {
+    "id": "evo-vintage-amalfi-travel-poster",
+    "category": "EvoLink",
+    "title": "南岸帆影旅行海报",
+    "ratio": 0.7759,
+    "ref": false,
+    "prompt": "设计一张复古丝印旅行海报，左上粗体印 {{地名|CALA}}，右上浅金圆日。青蓝色海湾和层叠的青绿色远山，左下奶油色与杏色民居沿岩壁错落排列，砖红三角屋顶，细长深蓝窗。右下橙白双帆小船与短横线波纹呼应，明亮午后光，限色大块面。",
+    "note": "EvoLink 主题练习 · 旅行海报。本图为独立绘制的构图示意。",
+    "credit": "图文 · MagicPrompt 原创，选题参考 EvoLink 画廊",
+    "source": "https://evolink.ai/zh/gpt-image-2-prompts/vintage-amalfi-travel-poster",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "EvoLink",
+      "旅行海报",
+      "原创示意"
+    ]
+  },
+  {
+    "id": "evo-saas-dashboard-laptop-mockup",
+    "category": "EvoLink",
+    "title": "Orbit 数据看板样机",
+    "ratio": 0.7759,
+    "ref": false,
+    "prompt": "为 {{产品|Orbit}} 设计竖版 SaaS 首屏宣传图，深靛背景与同心蓝色光晕。银色笔记本正面居中，屏幕界面使用左侧深色导航，右侧白底三张关键指标卡和十二根圆角紫色柱状图，最高柱用青绿标记。上方留白放大号白字产品名，底部居中放一行英文口号。克制的科技感，几何图形。",
+    "note": "EvoLink 主题练习 · UI 界面。本图为独立绘制的构图示意。",
+    "credit": "图文 · MagicPrompt 原创，选题参考 EvoLink 画廊",
+    "source": "https://evolink.ai/zh/gpt-image-2-prompts/saas-dashboard-laptop-mockup",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "EvoLink",
+      "UI 界面",
+      "原创示意"
+    ]
+  },
+  {
+    "id": "evo-strawberry-soft-serve-product-photo",
+    "category": "EvoLink",
+    "title": "草莓旋涡 · 夏日产品照",
+    "ratio": 0.7759,
+    "ref": false,
+    "prompt": "竖构图商业静物摄影。居中拍摄一杯{{口味|草莓}}软冰淇淋，米杏色微锥纸杯上印酒红色 Swirl，下方细字 NO. 12。粉白奶油向上盘旋六层，顶端一枚红色鲜果和绿叶。浅桃背景加珊瑚色圆形背板，左前方大柔光箱，右下椭圆软投影。上方粗体 BERRY，下方小字口味，强调食物肌理和冷暖层次。",
+    "note": "EvoLink 主题练习 · 产品摄影。本图为独立绘制的构图示意。",
+    "credit": "图文 · MagicPrompt 原创，选题参考 EvoLink 画廊",
+    "source": "https://evolink.ai/zh/gpt-image-2-prompts/strawberry-soft-serve-product-photo",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "EvoLink",
+      "产品摄影",
+      "原创示意"
+    ]
+  },
+  {
+    "id": "evo-sci-fi-movie-teaser-poster",
+    "category": "EvoLink",
+    "title": "档案之门 · 电影预告",
+    "ratio": 0.7759,
+    "ref": false,
+    "prompt": "创作一幅科幻悬疑电影竖版预告，片名 {{标题|ARCHIVE}}，上方米白大写字母宽字距。夜空下大量细长蓝黑色档案柱围绕一扇巨大发光的琥珀色门，冷暖对撞，中央单点透视。门前只有一个极小背影，光线沿地面呈梯形向前延伸，底端只印日期。简约、空旷、安静。",
+    "note": "EvoLink 主题练习 · 营销海报。本图为独立绘制的构图示意。",
+    "credit": "图文 · MagicPrompt 原创，选题参考 EvoLink 画廊",
+    "source": "https://evolink.ai/zh/gpt-image-2-prompts/sci-fi-movie-teaser-poster",
+    "author": "MagicPrompt",
+    "imageAuthor": "MagicPrompt",
+    "license": "MagicPrompt",
+    "tags": [
+      "EvoLink",
+      "营销海报",
+      "原创示意"
+    ]
+  }
+]
